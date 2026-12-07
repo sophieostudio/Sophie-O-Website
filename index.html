@@ -1,3 +1,4 @@
+
 <!DOCTYPE html>
 <html lang="en">
 
@@ -6,85 +7,144 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
 
-  <title>Sophie-O Design Studio | Custom Web Design in Montana</title>
+  <title>Sophie-O Design Studio | Custom Website Design in Montana</title>
 
-  <meta name="description" content="Independent Montana web design studio creating distinctive custom websites for businesses, creatives and celebrations.">
+  <meta name="description" content="Independent Montana web design studio creating intentional, accessible and custom websites for small businesses, creatives and meaningful celebrations. Custom websites starting at $500.">
 
   <meta name="theme-color" content="#FAF7F4">
 
-  <link rel="icon" href="images/sophie-o-icon.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="styles.css?v=2">
+  <!-- SOCIAL SHARING -->
 
-  <script src="script.js" defer></script>
+  <meta property="og:title" content="Sophie-O Design Studio | Different by Design">
+  <meta property="og:description" content="Thoughtfully designed websites built around your brand, your audience and your ambitions. Montana based. Creating everywhere.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://sophieodesignstudio.com/">
+  <meta property="og:locale" content="en_US">
+  <meta property="og:site_name" content="Sophie-O Design Studio">
+
+  <!-- WEBSITE RESOURCES -->
+
+  <link rel="canonical" href="https://sophieodesignstudio.com/">
+
+  <link rel="icon"
+        href="images/sophie-o-icon.svg"
+        type="image/svg+xml">
+
+  <link rel="stylesheet" href="styles.css?v=4">
+
+  <script src="script.js?v=4" defer></script>
 
 </head>
 
 <body>
 
-  <!-- CUSTOM VECTOR ICONS -->
+  <!-- =================================
+       ACCESSIBLE SKIP NAVIGATION
+  ================================== -->
+
+  <a class="skip" href="#main">
+    Skip to main content
+  </a>
+
+  <!-- =================================
+       CUSTOM VECTOR ICONS
+  ================================== -->
 
   <svg xmlns="http://www.w3.org/2000/svg"
        width="0"
        height="0"
        aria-hidden="true"
+       focusable="false"
        style="position:absolute;overflow:hidden;pointer-events:none;">
 
     <defs>
 
       <symbol id="icon-star" viewBox="0 0 24 24">
+
         <path d="M12 1v22 M1 12h22 M4.2 4.2l15.6 15.6 M4.2 19.8L19.8 4.2"
               fill="none"
               stroke="currentColor"
               stroke-width="2.5"
               stroke-linecap="round"/>
+
       </symbol>
 
       <symbol id="icon-arrow" viewBox="0 0 24 24">
+
         <path d="M5 19L19 5 M5 5h14v14"
               fill="none"
               stroke="currentColor"
               stroke-width="1.6"
               stroke-linecap="round"
               stroke-linejoin="round"/>
+
       </symbol>
 
       <symbol id="icon-up" viewBox="0 0 24 24">
+
         <path d="M12 20V4 M5 11l7-7 7 7"
               fill="none"
               stroke="currentColor"
               stroke-width="1.6"
               stroke-linecap="round"
               stroke-linejoin="round"/>
+
+      </symbol>
+
+      <symbol id="icon-check" viewBox="0 0 24 24">
+
+        <path d="M5 12l4 4L19 6"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.6"
+              stroke-linecap="round"
+              stroke-linejoin="round"/>
+
       </symbol>
 
     </defs>
 
   </svg>
 
-  <a class="skip" href="#main">Skip to content</a>
-
-  <!-- NAVIGATION -->
+  <!-- =================================
+       MAIN NAVIGATION
+  ================================== -->
 
   <header class="site-header">
 
     <nav aria-label="Main navigation">
 
-      <a class="logo" href="index.html">
+      <a class="logo"
+         href="index.html"
+         aria-label="Sophie-O Design Studio home">
+
         <img src="images/sophie-o-logo.svg"
              alt="Sophie-O Design Studio">
+
       </a>
 
       <div class="nav-links">
 
         <a href="#work">Work</a>
+
         <a href="#about">Studio</a>
+
         <a href="#services">Services</a>
 
+        <a href="#investment">Investment</a>
+
         <a class="nav-cta" href="#contact">
+
           Let's talk
-          <svg class="brand-icon" aria-hidden="true">
+
+          <svg class="brand-icon"
+               aria-hidden="true"
+               focusable="false">
+
             <use href="#icon-arrow"/>
+
           </svg>
+
         </a>
 
       </div>
@@ -93,7 +153,11 @@
 
   </header>
 
-  <main id="main">
+  <!-- =================================
+       MAIN CONTENT
+  ================================== -->
+
+  <main id="main" tabindex="-1">
 
     <!-- =================================
          HERO SECTION
@@ -104,6 +168,7 @@
       <div class="edition">
 
         <span>Independent creative design studio</span>
+
         <span>Montana, USA / Est. 2026</span>
 
       </div>
@@ -120,11 +185,13 @@
 
         </h1>
 
-        <!-- ROTATING BRAND SEAL -->
+        <!-- DECORATIVE ROTATING BRAND SEAL -->
 
         <div class="seal" aria-hidden="true">
 
-          <svg viewBox="0 0 160 160">
+          <svg viewBox="0 0 160 160"
+               aria-hidden="true"
+               focusable="false">
 
             <defs>
 
@@ -136,7 +203,9 @@
             <text>
 
               <textPath href="#circletext" textLength="365">
+
                 DIFFERENT BY DESIGN · SOPHIE-O STUDIO ·
+
               </textPath>
 
             </text>
@@ -144,16 +213,24 @@
           </svg>
 
           <span class="seal-center">
-            <svg class="brand-icon seal-star" aria-hidden="true">
+
+            <svg class="brand-icon seal-star"
+                 aria-hidden="true"
+                 focusable="false">
+
               <use href="#icon-star"/>
+
             </svg>
+
           </span>
 
         </div>
 
         <span class="hero-note">
+
           A little unexpected.<br>
           Entirely intentional.
+
         </span>
 
       </div>
@@ -161,17 +238,25 @@
       <div class="hero-end">
 
         <p>
-          Custom websites for small businesses, creatives
-          and life's meaningful moments. Built around you,
-          never a template.
+          Custom websites for businesses, creatives and
+          meaningful moments. Thoughtfully designed to
+          elevate your brand, connect with your audience
+          and create digital experiences that work as
+          beautifully as they look.
         </p>
 
         <a href="#contact" class="round-link">
 
           <span>
-            <svg class="brand-icon" aria-hidden="true">
+
+            <svg class="brand-icon"
+                 aria-hidden="true"
+                 focusable="false">
+
               <use href="#icon-arrow"/>
+
             </svg>
+
           </span>
 
           Start a project
@@ -188,6 +273,11 @@
 
     <div class="ticker">
 
+      <span class="sr-only">
+        Design, development, individuality.
+        Made with intention.
+      </span>
+
       <div class="ticker-window" aria-hidden="true">
 
         <div class="ticker-track">
@@ -197,47 +287,115 @@
           <div class="ticker-group">
 
             <span>
+
               DESIGN
-              <svg class="brand-icon"><use href="#icon-star"/></svg>
+
+              <svg class="brand-icon" focusable="false">
+                <use href="#icon-star"/>
+              </svg>
+
               DEVELOPMENT
-              <svg class="brand-icon"><use href="#icon-star"/></svg>
+
+              <svg class="brand-icon" focusable="false">
+                <use href="#icon-star"/>
+              </svg>
+
               INDIVIDUALITY
-              <svg class="brand-icon"><use href="#icon-star"/></svg>
+
+              <svg class="brand-icon" focusable="false">
+                <use href="#icon-star"/>
+              </svg>
+
               MADE WITH INTENTION
-              <svg class="brand-icon"><use href="#icon-star"/></svg>
+
+              <svg class="brand-icon" focusable="false">
+                <use href="#icon-star"/>
+              </svg>
+
             </span>
 
             <span>
+
               DESIGN
-              <svg class="brand-icon"><use href="#icon-star"/></svg>
+
+              <svg class="brand-icon" focusable="false">
+                <use href="#icon-star"/>
+              </svg>
+
               DEVELOPMENT
-              <svg class="brand-icon"><use href="#icon-star"/></svg>
+
+              <svg class="brand-icon" focusable="false">
+                <use href="#icon-star"/>
+              </svg>
+
               INDIVIDUALITY
-              <svg class="brand-icon"><use href="#icon-star"/></svg>
+
+              <svg class="brand-icon" focusable="false">
+                <use href="#icon-star"/>
+              </svg>
+
               MADE WITH INTENTION
-              <svg class="brand-icon"><use href="#icon-star"/></svg>
+
+              <svg class="brand-icon" focusable="false">
+                <use href="#icon-star"/>
+              </svg>
+
             </span>
 
             <span>
+
               DESIGN
-              <svg class="brand-icon"><use href="#icon-star"/></svg>
+
+              <svg class="brand-icon" focusable="false">
+                <use href="#icon-star"/>
+              </svg>
+
               DEVELOPMENT
-              <svg class="brand-icon"><use href="#icon-star"/></svg>
+
+              <svg class="brand-icon" focusable="false">
+                <use href="#icon-star"/>
+              </svg>
+
               INDIVIDUALITY
-              <svg class="brand-icon"><use href="#icon-star"/></svg>
+
+              <svg class="brand-icon" focusable="false">
+                <use href="#icon-star"/>
+              </svg>
+
               MADE WITH INTENTION
-              <svg class="brand-icon"><use href="#icon-star"/></svg>
+
+              <svg class="brand-icon" focusable="false">
+                <use href="#icon-star"/>
+              </svg>
+
             </span>
 
             <span>
+
               DESIGN
-              <svg class="brand-icon"><use href="#icon-star"/></svg>
+
+              <svg class="brand-icon" focusable="false">
+                <use href="#icon-star"/>
+              </svg>
+
               DEVELOPMENT
-              <svg class="brand-icon"><use href="#icon-star"/></svg>
+
+              <svg class="brand-icon" focusable="false">
+                <use href="#icon-star"/>
+              </svg>
+
               INDIVIDUALITY
-              <svg class="brand-icon"><use href="#icon-star"/></svg>
+
+              <svg class="brand-icon" focusable="false">
+                <use href="#icon-star"/>
+              </svg>
+
               MADE WITH INTENTION
-              <svg class="brand-icon"><use href="#icon-star"/></svg>
+
+              <svg class="brand-icon" focusable="false">
+                <use href="#icon-star"/>
+              </svg>
+
             </span>
 
           </div>
@@ -247,47 +405,115 @@
           <div class="ticker-group">
 
             <span>
+
               DESIGN
-              <svg class="brand-icon"><use href="#icon-star"/></svg>
+
+              <svg class="brand-icon" focusable="false">
+                <use href="#icon-star"/>
+              </svg>
+
               DEVELOPMENT
-              <svg class="brand-icon"><use href="#icon-star"/></svg>
+
+              <svg class="brand-icon" focusable="false">
+                <use href="#icon-star"/>
+              </svg>
+
               INDIVIDUALITY
-              <svg class="brand-icon"><use href="#icon-star"/></svg>
+
+              <svg class="brand-icon" focusable="false">
+                <use href="#icon-star"/>
+              </svg>
+
               MADE WITH INTENTION
-              <svg class="brand-icon"><use href="#icon-star"/></svg>
+
+              <svg class="brand-icon" focusable="false">
+                <use href="#icon-star"/>
+              </svg>
+
             </span>
 
             <span>
+
               DESIGN
-              <svg class="brand-icon"><use href="#icon-star"/></svg>
+
+              <svg class="brand-icon" focusable="false">
+                <use href="#icon-star"/>
+              </svg>
+
               DEVELOPMENT
-              <svg class="brand-icon"><use href="#icon-star"/></svg>
+
+              <svg class="brand-icon" focusable="false">
+                <use href="#icon-star"/>
+              </svg>
+
               INDIVIDUALITY
-              <svg class="brand-icon"><use href="#icon-star"/></svg>
+
+              <svg class="brand-icon" focusable="false">
+                <use href="#icon-star"/>
+              </svg>
+
               MADE WITH INTENTION
-              <svg class="brand-icon"><use href="#icon-star"/></svg>
+
+              <svg class="brand-icon" focusable="false">
+                <use href="#icon-star"/>
+              </svg>
+
             </span>
 
             <span>
+
               DESIGN
-              <svg class="brand-icon"><use href="#icon-star"/></svg>
+
+              <svg class="brand-icon" focusable="false">
+                <use href="#icon-star"/>
+              </svg>
+
               DEVELOPMENT
-              <svg class="brand-icon"><use href="#icon-star"/></svg>
+
+              <svg class="brand-icon" focusable="false">
+                <use href="#icon-star"/>
+              </svg>
+
               INDIVIDUALITY
-              <svg class="brand-icon"><use href="#icon-star"/></svg>
+
+              <svg class="brand-icon" focusable="false">
+                <use href="#icon-star"/>
+              </svg>
+
               MADE WITH INTENTION
-              <svg class="brand-icon"><use href="#icon-star"/></svg>
+
+              <svg class="brand-icon" focusable="false">
+                <use href="#icon-star"/>
+              </svg>
+
             </span>
 
             <span>
+
               DESIGN
-              <svg class="brand-icon"><use href="#icon-star"/></svg>
+
+              <svg class="brand-icon" focusable="false">
+                <use href="#icon-star"/>
+              </svg>
+
               DEVELOPMENT
-              <svg class="brand-icon"><use href="#icon-star"/></svg>
+
+              <svg class="brand-icon" focusable="false">
+                <use href="#icon-star"/>
+              </svg>
+
               INDIVIDUALITY
-              <svg class="brand-icon"><use href="#icon-star"/></svg>
+
+              <svg class="brand-icon" focusable="false">
+                <use href="#icon-star"/>
+              </svg>
+
               MADE WITH INTENTION
-              <svg class="brand-icon"><use href="#icon-star"/></svg>
+
+              <svg class="brand-icon" focusable="false">
+                <use href="#icon-star"/>
+              </svg>
+
             </span>
 
           </div>
@@ -296,9 +522,11 @@
 
       </div>
 
+      <!-- CONTROLS BOTH DECORATIVE ANIMATIONS -->
+
       <button type="button"
               id="motion-toggle"
-              aria-label="Pause moving banner"
+              aria-label="Pause decorative animations"
               hidden>
 
         Pause
@@ -308,24 +536,220 @@
     </div>
 
     <!-- =================================
-         SELECTED WORK
+         THE VALUE OF GOOD DESIGN
     ================================== -->
 
-    <section class="work section" id="work">
+    <section class="value-section section"
+             id="why-design"
+             aria-labelledby="value-title">
 
       <div class="edition">
 
-        <span>01 / Selected work</span>
+        <span>01 / Design with purpose</span>
+
+        <span>More than a website</span>
+
+      </div>
+
+      <div class="value-intro">
+
+        <div>
+
+          <span class="micro">
+
+            THE DIFFERENCE IS IN THE DETAILS.
+
+          </span>
+
+          <h2 id="value-title">
+
+            Good design is an investment,<br>
+
+            <em>not just an expense.</em>
+
+          </h2>
+
+        </div>
+
+        <p>
+          Your website is often the first interaction
+          someone has with your business. It should do
+          more than look beautiful. It should communicate
+          who you are, build confidence in what you do
+          and make it easier for the right people to
+          connect with you.
+        </p>
+
+      </div>
+
+      <div class="value-grid">
+
+        <!-- VALUE 01 -->
+
+        <article class="value-item">
+
+          <div class="value-number">
+
+            <span aria-hidden="true">01 /</span>
+
+            <svg class="brand-icon"
+                 aria-hidden="true"
+                 focusable="false">
+
+              <use href="#icon-star"/>
+
+            </svg>
+
+          </div>
+
+          <h3>Make an impression.</h3>
+
+          <p>
+            Establish a professional online presence
+            that reflects the quality, personality
+            and credibility of your business.
+          </p>
+
+        </article>
+
+        <!-- VALUE 02 -->
+
+        <article class="value-item">
+
+          <div class="value-number">
+
+            <span aria-hidden="true">02 /</span>
+
+            <svg class="brand-icon"
+                 aria-hidden="true"
+                 focusable="false">
+
+              <use href="#icon-star"/>
+
+            </svg>
+
+          </div>
+
+          <h3>Turn interest into action.</h3>
+
+          <p>
+            Thoughtful layouts and clear navigation
+            make it easier for visitors to inquire,
+            request estimates, book or get in touch.
+          </p>
+
+        </article>
+
+        <!-- VALUE 03 -->
+
+        <article class="value-item">
+
+          <div class="value-number">
+
+            <span aria-hidden="true">03 /</span>
+
+            <svg class="brand-icon"
+                 aria-hidden="true"
+                 focusable="false">
+
+              <use href="#icon-star"/>
+
+            </svg>
+
+          </div>
+
+          <h3>Stand out intentionally.</h3>
+
+          <p>
+            A custom website shaped around your
+            identity, audience and goals, rather
+            than fitting your business into a
+            generic design.
+          </p>
+
+        </article>
+
+        <!-- VALUE 04 -->
+
+        <article class="value-item">
+
+          <div class="value-number">
+
+            <span aria-hidden="true">04 /</span>
+
+            <svg class="brand-icon"
+                 aria-hidden="true"
+                 focusable="false">
+
+              <use href="#icon-star"/>
+
+            </svg>
+
+          </div>
+
+          <h3>Focus on what you do best.</h3>
+
+          <p>
+            Spend less time figuring out design,
+            development and technical details.
+            I'll help bring everything together
+            from the initial idea to launch.
+          </p>
+
+        </article>
+
+      </div>
+
+      <div class="value-end">
+
+        <p>Made with intention. Built around you.</p>
+
+        <a href="#investment" class="about-link">
+
+          Explore the investment
+
+          <svg class="brand-icon"
+               aria-hidden="true"
+               focusable="false">
+
+            <use href="#icon-arrow"/>
+
+          </svg>
+
+        </a>
+
+      </div>
+
+    </section>
+
+    <!-- =================================
+         SELECTED WORK
+    ================================== -->
+
+    <section class="work section"
+             id="work"
+             aria-labelledby="work-title">
+
+      <div class="edition">
+
+        <span>02 / Selected work</span>
+
         <span>2026 — ongoing</span>
 
       </div>
 
       <div class="section-intro">
 
-        <h2>Made to <em>matter.</em></h2>
+        <h2 id="work-title">
+
+          Made to <em>matter.</em>
+
+        </h2>
 
         <p>
-          A few different stories, told through design.
+          Different stories, different audiences,
+          different ideas. Each project is an exploration
+          of how thoughtful design can bring a vision to life.
         </p>
 
       </div>
@@ -334,14 +758,17 @@
 
         <!-- PROJECT 01: MORE TO MISSOULA -->
 
-        <article class="portfolio-project">
+        <article class="portfolio-project"
+                 aria-labelledby="missoula-title">
 
           <a class="portfolio-image missoula-preview"
-             href="more-to-missoula.html">
+             href="more-to-missoula.html"
+             aria-label="Explore the More to Missoula case study">
 
             <img src="images/project-missoula.png"
-                 alt="Explore More to Missoula case study"
-                 loading="lazy">
+                 alt="Website design preview for More to Missoula, a community-focused website."
+                 loading="lazy"
+                 decoding="async">
 
           </a>
 
@@ -350,10 +777,16 @@
             <div>
 
               <span class="micro">
+
                 01 / Academic project
+
               </span>
 
-              <h3>More to Missoula</h3>
+              <h3 id="missoula-title">
+
+                More to Missoula
+
+              </h3>
 
               <p>Community website</p>
 
@@ -361,10 +794,14 @@
 
             <a class="portfolio-arrow"
                href="more-to-missoula.html"
-               aria-label="Read More to Missoula case study">
+               aria-label="Read the More to Missoula case study">
 
-              <svg class="brand-icon" aria-hidden="true">
+              <svg class="brand-icon"
+                   aria-hidden="true"
+                   focusable="false">
+
                 <use href="#icon-arrow"/>
+
               </svg>
 
             </a>
@@ -375,16 +812,19 @@
 
         <!-- PROJECT 02: SOPHIE & DRAVEN -->
 
-        <article class="portfolio-project">
+        <article class="portfolio-project"
+                 aria-labelledby="wedding-title">
 
           <a class="portfolio-image wedding-preview"
              href="https://sophieanddraven.com"
              target="_blank"
-             rel="noopener noreferrer">
+             rel="noopener noreferrer"
+             aria-label="Visit the Sophie and Draven wedding website, opens in a new tab">
 
             <img src="images/project-wedding.png"
-                 alt="Visit Sophie and Draven wedding website"
-                 loading="lazy">
+                 alt="Website design preview for Sophie and Draven's wedding."
+                 loading="lazy"
+                 decoding="async">
 
           </a>
 
@@ -393,10 +833,16 @@
             <div>
 
               <span class="micro">
+
                 02 / Personal project
+
               </span>
 
-              <h3>Sophie &amp; Draven</h3>
+              <h3 id="wedding-title">
+
+                Sophie &amp; Draven
+
+              </h3>
 
               <p>Wedding website</p>
 
@@ -406,10 +852,14 @@
                href="https://sophieanddraven.com"
                target="_blank"
                rel="noopener noreferrer"
-               aria-label="Visit Sophie and Draven wedding website">
+               aria-label="Visit the Sophie and Draven wedding website, opens in a new tab">
 
-              <svg class="brand-icon" aria-hidden="true">
+              <svg class="brand-icon"
+                   aria-hidden="true"
+                   focusable="false">
+
                 <use href="#icon-arrow"/>
+
               </svg>
 
             </a>
@@ -420,13 +870,15 @@
 
         <!-- PROJECT 03: MY FAVORITE CATS -->
 
-        <article class="portfolio-project">
+        <article class="portfolio-project"
+                 aria-labelledby="cats-title">
 
           <div class="portfolio-image cats-preview">
 
             <img src="images/project-cats.png"
-                 alt="My Favorite Cats homepage"
-                 loading="lazy">
+                 alt="Homepage design for My Favorite Cats, an educational website about cats."
+                 loading="lazy"
+                 decoding="async">
 
           </div>
 
@@ -435,10 +887,16 @@
             <div>
 
               <span class="micro">
+
                 03 / Academic project
+
               </span>
 
-              <h3>My Favorite Cats</h3>
+              <h3 id="cats-title">
+
+                My Favorite Cats
+
+              </h3>
 
               <p>Educational website</p>
 
@@ -450,13 +908,15 @@
 
         <!-- PROJECT 04: SOPHIE-O DESIGN STUDIO -->
 
-        <article class="portfolio-project">
+        <article class="portfolio-project"
+                 aria-labelledby="studio-project-title">
 
-          <div class="portfolio-image studio-preview studio-art"
-               aria-label="Sophie-O studio visual identity">
+          <div class="portfolio-image studio-preview studio-art">
 
             <img src="images/sophie-o-logo.svg"
-                 alt="Sophie-O Design Studio wordmark">
+                 alt="Sophie-O Design Studio wordmark"
+                 loading="lazy"
+                 decoding="async">
 
             <span>Different by design.</span>
 
@@ -467,10 +927,16 @@
             <div>
 
               <span class="micro">
+
                 04 / Self-initiated project
+
               </span>
 
-              <h3>Sophie-O Design Studio</h3>
+              <h3 id="studio-project-title">
+
+                Sophie-O Design Studio
+
+              </h3>
 
               <p>Studio identity &amp; website</p>
 
@@ -488,11 +954,14 @@
          ABOUT THE STUDIO
     ================================== -->
 
-    <section class="about section" id="about">
+    <section class="about section"
+             id="about"
+             aria-labelledby="about-title">
 
       <div class="edition">
 
-        <span>02 / Behind the studio</span>
+        <span>03 / Behind the studio</span>
+
         <span>Independently owned</span>
 
       </div>
@@ -502,21 +971,28 @@
         <figure class="portrait">
 
           <img src="images/sophie-portrait.jpg"
-               alt="Sophie, founder of Sophie-O Design Studio"
-               loading="lazy">
+               alt="Portrait of Sophie, founder and designer of Sophie-O Design Studio."
+               loading="lazy"
+               decoding="async">
 
           <figcaption>
+
             THE HUMAN BEHIND IT ALL / SOPHIE
+
           </figcaption>
 
         </figure>
 
         <div class="about-content">
 
-          <h2>
+          <h2 id="about-title">
+
             A designer.<br>
+
             A dreamer.<br>
+
             <em>A little different.</em>
+
           </h2>
 
           <p class="lead">
@@ -527,27 +1003,44 @@
           </p>
 
           <p>
-
             I'm a Montana-based designer completing my BFA
-            in Media Arts with a focus on web design.
-            I bring an artistic perspective to websites
+            in Media Arts and pursuing a certificate in
+            Web Design. I bring an artistic perspective
+            and an intentional approach to websites
             that need to work as beautifully as they look.
-
           </p>
 
           <p>
+            I believe small businesses deserve thoughtful,
+            professional design that reflects the heart
+            behind what they do. Every project begins
+            with understanding your story, your audience
+            and what you want to accomplish.
+          </p>
 
+          <p>
             Sophie-O started with a nickname from my mom.
-            Today it's a studio built around curiosity,
-            individuality and the joy of creating.
+            Today it's an independent studio built around
+            curiosity, individuality and the joy of creating.
+          </p>
 
+          <p>
+            When you work with Sophie-O, you're working
+            directly with me. From our first conversation
+            to the final details, I want the experience
+            to feel personal, collaborative and meaningful.
           </p>
 
           <a class="about-link" href="#contact">
 
             Let's get to know each other
-            <svg class="brand-icon" aria-hidden="true">
+
+            <svg class="brand-icon"
+                 aria-hidden="true"
+                 focusable="false">
+
               <use href="#icon-arrow"/>
+
             </svg>
 
           </a>
@@ -562,25 +1055,33 @@
          SERVICES SECTION
     ================================== -->
 
-    <section class="services section" id="services">
+    <section class="services section"
+             id="services"
+             aria-labelledby="services-title">
 
       <div class="edition">
 
-        <span>03 / What I do</span>
+        <span>04 / What I do</span>
+
         <span>Made for you</span>
 
       </div>
 
       <div class="section-intro">
 
-        <h2>
+        <h2 id="services-title">
+
           Not one size<br>
+
           <em>fits all.</em>
+
         </h2>
 
         <p>
-          Distinctive digital experiences,
-          built around your goals.
+          Distinctive digital experiences, built around
+          your goals. Every project is approached with
+          care, creativity, accessibility and a little
+          individuality.
         </p>
 
       </div>
@@ -593,9 +1094,13 @@
 
           <summary>
 
-            <span>01</span>
+            <span aria-hidden="true">01</span>
 
-            <h3>Custom website design</h3>
+            <span class="accordion-title">
+
+              Custom website design
+
+            </span>
 
             <span class="plus" aria-hidden="true"></span>
 
@@ -604,16 +1109,38 @@
           <div class="service-copy">
 
             <p>
-              A custom digital home for your business,
-              with responsive layouts, clear navigation
-              and a design that reflects your brand.
+              A completely custom digital home for your
+              business. From thoughtful visual design
+              to responsive development, I create websites
+              that reflect your identity, communicate your
+              services and make it easier for customers
+              to connect with you.
             </p>
 
-            <a href="#contact">
-              Request a quote
-              <svg class="brand-icon" aria-hidden="true">
+            <p>
+              Available for small businesses, independent
+              creatives, service providers and personal brands.
+            </p>
+
+            <p>
+              Accessibility considerations are incorporated
+              throughout the design and development process,
+              including readable content, keyboard navigation,
+              responsive layouts and accessible forms.
+            </p>
+
+            <a href="#investment">
+
+              Explore custom website packages
+
+              <svg class="brand-icon"
+                   aria-hidden="true"
+                   focusable="false">
+
                 <use href="#icon-arrow"/>
+
               </svg>
+
             </a>
 
           </div>
@@ -626,9 +1153,13 @@
 
           <summary>
 
-            <span>02</span>
+            <span aria-hidden="true">02</span>
 
-            <h3>Wedding &amp; event websites</h3>
+            <span class="accordion-title">
+
+              Wedding &amp; event websites
+
+            </span>
 
             <span class="plus" aria-hidden="true"></span>
 
@@ -637,15 +1168,30 @@
           <div class="service-copy">
 
             <p>
-              A personal space for your story,
-              celebration details and guest information.
+              Your celebration deserves a digital experience
+              as personal as the event itself. Share your story,
+              important details, schedules, photographs and
+              guest information through a thoughtfully
+              designed website.
+            </p>
+
+            <p>
+              RSVP integrations, countdowns and personalized
+              design details can be included based on your needs.
             </p>
 
             <a href="#contact">
-              Request a quote
-              <svg class="brand-icon" aria-hidden="true">
+
+              Request a wedding or event website quote
+
+              <svg class="brand-icon"
+                   aria-hidden="true"
+                   focusable="false">
+
                 <use href="#icon-arrow"/>
+
               </svg>
+
             </a>
 
           </div>
@@ -658,9 +1204,13 @@
 
           <summary>
 
-            <span>03</span>
+            <span aria-hidden="true">03</span>
 
-            <h3>Website redesign</h3>
+            <span class="accordion-title">
+
+              Website redesign
+
+            </span>
 
             <span class="plus" aria-hidden="true"></span>
 
@@ -669,15 +1219,31 @@
           <div class="service-copy">
 
             <p>
-              Give an existing website a fresh visual
-              direction and a more intuitive experience.
+              Has your business outgrown its current website?
+              Give your online presence a fresh creative
+              direction, improved navigation and a more
+              intuitive experience across devices.
+            </p>
+
+            <p>
+              Redesign projects begin with a review of
+              your existing website and a conversation
+              about what is and isn't working, including
+              potential usability and accessibility barriers.
             </p>
 
             <a href="#contact">
-              Request a quote
-              <svg class="brand-icon" aria-hidden="true">
+
+              Let's refresh your website
+
+              <svg class="brand-icon"
+                   aria-hidden="true"
+                   focusable="false">
+
                 <use href="#icon-arrow"/>
+
               </svg>
+
             </a>
 
           </div>
@@ -690,9 +1256,13 @@
 
           <summary>
 
-            <span>04</span>
+            <span aria-hidden="true">04</span>
 
-            <h3>Website maintenance</h3>
+            <span class="accordion-title">
+
+              Website maintenance
+
+            </span>
 
             <span class="plus" aria-hidden="true"></span>
 
@@ -701,15 +1271,32 @@
           <div class="service-copy">
 
             <p>
-              Optional ongoing content updates and
-              small design adjustments, scoped to your needs.
+              Your website should evolve alongside your
+              business. Optional ongoing support keeps
+              your information current through content
+              updates, image replacements, minor design
+              adjustments and basic functionality checks.
+            </p>
+
+            <p>
+              Website care plans start at $35 per month.
+              The included monthly work is defined in your
+              maintenance agreement. Larger updates and
+              new features are quoted separately.
             </p>
 
             <a href="#contact">
-              Request a quote
-              <svg class="brand-icon" aria-hidden="true">
+
+              Ask about website maintenance
+
+              <svg class="brand-icon"
+                   aria-hidden="true"
+                   focusable="false">
+
                 <use href="#icon-arrow"/>
+
               </svg>
+
             </a>
 
           </div>
@@ -721,72 +1308,531 @@
     </section>
 
     <!-- =================================
-         THE DESIGN PROCESS
+         WEBSITE PACKAGES & INVESTMENT
     ================================== -->
 
-    <section class="process section" id="process">
+    <section class="investment section"
+             id="investment"
+             aria-labelledby="investment-title">
 
       <div class="edition">
 
-        <span>04 / The process</span>
+        <span>05 / The investment</span>
+
+        <span>Thoughtful design. Lasting value.</span>
+
+      </div>
+
+      <div class="section-intro">
+
+        <h2 id="investment-title">
+
+          Designed for<br>
+
+          <em>where you're going.</em>
+
+        </h2>
+
+        <p>
+          Every business is different. These starting
+          packages provide a foundation for creating
+          something that feels right for your goals,
+          your audience and your budget.
+        </p>
+
+      </div>
+
+      <div class="pricing-grid">
+
+        <!-- ESSENTIAL PACKAGE -->
+
+        <article class="pricing-card"
+                 aria-labelledby="essential-title">
+
+          <div class="pricing-edition">
+
+            <span>01 / The starting point</span>
+
+            <svg class="brand-icon"
+                 aria-hidden="true"
+                 focusable="false">
+
+              <use href="#icon-star"/>
+
+            </svg>
+
+          </div>
+
+          <h3 id="essential-title">The Essential.</h3>
+
+          <p class="pricing-description">
+            A thoughtful introduction to your business.
+            Perfect for new brands and small businesses
+            looking to establish a professional presence.
+          </p>
+
+          <div class="price-block">
+
+            <span class="price-label">Starting at</span>
+
+            <p class="price">$500</p>
+
+            <span class="price-type">
+
+              One-time project investment
+
+            </span>
+
+          </div>
+
+          <ul class="pricing-features" role="list">
+
+            <li>Up to 3 custom-designed pages</li>
+
+            <li>Personalized visual direction</li>
+
+            <li>Mobile and desktop optimization</li>
+
+            <li>Foundational on-page SEO</li>
+
+            <li>Accessibility-focused design and development</li>
+
+            <li>Basic contact integration</li>
+
+            <li>Domain and hosting setup</li>
+
+            <li>Pre-launch functionality and accessibility checks</li>
+
+            <li>1 round of revisions</li>
+
+            <li>14 days of post-launch technical support</li>
+
+          </ul>
+
+          <a class="package-link"
+             href="#contact"
+             data-package="The Essential — Custom website">
+
+            Let's get started
+
+            <span class="sr-only">
+
+              with The Essential package
+
+            </span>
+
+            <svg class="brand-icon"
+                 aria-hidden="true"
+                 focusable="false">
+
+              <use href="#icon-arrow"/>
+
+            </svg>
+
+          </a>
+
+        </article>
+
+        <!-- SIGNATURE PACKAGE -->
+
+        <article class="pricing-card pricing-featured"
+                 aria-labelledby="signature-title">
+
+          <div class="pricing-edition">
+
+            <span>02 / The complete experience</span>
+
+            <svg class="brand-icon"
+                 aria-hidden="true"
+                 focusable="false">
+
+              <use href="#icon-star"/>
+
+            </svg>
+
+          </div>
+
+          <h3 id="signature-title">The Signature.</h3>
+
+          <p class="pricing-description">
+            A complete custom website for established
+            businesses and creatives ready to elevate
+            their online presence.
+          </p>
+
+          <div class="price-block">
+
+            <span class="price-label">Starting at</span>
+
+            <p class="price">$850</p>
+
+            <span class="price-type">
+
+              One-time project investment
+
+            </span>
+
+          </div>
+
+          <ul class="pricing-features" role="list">
+
+            <li>Up to 5 custom-designed pages</li>
+
+            <li>Creative direction and website strategy</li>
+
+            <li>Mobile and desktop optimization</li>
+
+            <li>Foundational local and on-page SEO</li>
+
+            <li>Accessibility-focused design and development</li>
+
+            <li>Custom contact or inquiry form</li>
+
+            <li>Gallery or portfolio integration</li>
+
+            <li>Website content assistance</li>
+
+            <li>Domain and hosting setup</li>
+
+            <li>Pre-launch functionality and accessibility checks</li>
+
+            <li>2 rounds of revisions</li>
+
+            <li>30 days of post-launch technical support</li>
+
+          </ul>
+
+          <a class="package-link"
+             href="#contact"
+             data-package="The Signature — Custom website">
+
+            Create something meaningful
+
+            <span class="sr-only">
+
+              with The Signature package
+
+            </span>
+
+            <svg class="brand-icon"
+                 aria-hidden="true"
+                 focusable="false">
+
+              <use href="#icon-arrow"/>
+
+            </svg>
+
+          </a>
+
+        </article>
+
+        <!-- ELEVATED PACKAGE -->
+
+        <article class="pricing-card"
+                 aria-labelledby="elevated-title">
+
+          <div class="pricing-edition">
+
+            <span>03 / Room to grow</span>
+
+            <svg class="brand-icon"
+                 aria-hidden="true"
+                 focusable="false">
+
+              <use href="#icon-star"/>
+
+            </svg>
+
+          </div>
+
+          <h3 id="elevated-title">The Elevated.</h3>
+
+          <p class="pricing-description">
+            A more comprehensive digital experience
+            for businesses with bigger ideas, additional
+            content and more specialized needs.
+          </p>
+
+          <div class="price-block">
+
+            <span class="price-label">Starting at</span>
+
+            <p class="price">$1,250</p>
+
+            <span class="price-type">
+
+              Custom project investment
+
+            </span>
+
+          </div>
+
+          <ul class="pricing-features" role="list">
+
+            <li>Expanded custom website structure</li>
+
+            <li>Personalized creative strategy</li>
+
+            <li>Responsive design and development</li>
+
+            <li>Expanded on-page SEO setup</li>
+
+            <li>Accessibility-focused design and development</li>
+
+            <li>Additional service or portfolio pages</li>
+
+            <li>Custom integrations based on scope</li>
+
+            <li>Analytics setup when requested</li>
+
+            <li>Domain and hosting configuration</li>
+
+            <li>Pre-launch functionality and accessibility checks</li>
+
+            <li>3 rounds of revisions</li>
+
+            <li>60 days of post-launch technical support</li>
+
+          </ul>
+
+          <a class="package-link"
+             href="#contact"
+             data-package="The Elevated — Custom website">
+
+            Dream a little bigger
+
+            <span class="sr-only">
+
+              with The Elevated package
+
+            </span>
+
+            <svg class="brand-icon"
+                 aria-hidden="true"
+                 focusable="false">
+
+              <use href="#icon-arrow"/>
+
+            </svg>
+
+          </a>
+
+        </article>
+
+      </div>
+
+      <!-- OPTIONAL WEBSITE CARE -->
+
+      <div class="care-banner">
+
+        <div class="care-content">
+
+          <span class="micro">
+
+            AFTER THE LAUNCH / OPTIONAL SUPPORT
+
+          </span>
+
+          <h3>Good things deserve care.</h3>
+
+          <p>
+            Keep your website feeling fresh with optional
+            ongoing maintenance, content updates, minor
+            adjustments and functionality checks.
+          </p>
+
+        </div>
+
+        <div class="care-price">
+
+          <span>Website care starting at</span>
+
+          <p>$35<span> / month</span></p>
+
+          <a class="about-link" href="#contact">
+
+            Explore ongoing support
+
+            <svg class="brand-icon"
+                 aria-hidden="true"
+                 focusable="false">
+
+              <use href="#icon-arrow"/>
+
+            </svg>
+
+          </a>
+
+        </div>
+
+      </div>
+
+      <!-- INVESTMENT TERMS -->
+
+      <div class="investment-note">
+
+        <svg class="brand-icon"
+             aria-hidden="true"
+             focusable="false">
+
+          <use href="#icon-star"/>
+
+        </svg>
+
+        <p>
+          All packages are starting prices, not fixed
+          project quotes. Final pricing depends on
+          project complexity, content and functionality.
+          Domain registration, paid hosting and third-party
+          subscriptions are separate. A 50% deposit reserves
+          your project after approval of your agreement,
+          with the remaining balance due before launch.
+        </p>
+
+      </div>
+
+      <div class="investment-note">
+
+        <svg class="brand-icon"
+             aria-hidden="true"
+             focusable="false">
+
+          <use href="#icon-star"/>
+
+        </svg>
+
+        <p>
+          Inclusive design is a consideration in every
+          package, regardless of project size or budget.
+          Projects aim to align with WCAG 2.2 Level AA
+          accessibility guidelines, with testing appropriate
+          to the agreed project scope.
+          <a href="#accessibility">
+            Learn more about my accessibility commitment.
+          </a>
+        </p>
+
+      </div>
+
+      <p class="custom-quote-note">
+
+        Looking for a wedding website, redesign or
+        something a little different?
+
+        <a href="#contact">
+
+          Let's create a personalized quote.
+
+        </a>
+
+      </p>
+
+    </section>
+
+    <!-- =================================
+         THE DESIGN PROCESS
+    ================================== -->
+
+    <section class="process section"
+             id="process"
+             aria-labelledby="process-title">
+
+      <div class="edition">
+
+        <span>06 / The process</span>
+
         <span>From idea to launch</span>
 
       </div>
 
-      <h2>
+      <h2 id="process-title">
+
         Good things<br>
+
         <em>take thought.</em>
+
       </h2>
 
-      <ol class="process-grid">
+      <p class="process-intro">
+
+        A website is more than its finished appearance.
+        Behind every project is a collaborative process
+        of research, creative decisions, development
+        and careful refinement.
+
+      </p>
+
+      <ol class="process-grid" role="list">
 
         <li>
 
-          <span>01</span>
+          <span aria-hidden="true">01</span>
 
           <h3>Discover</h3>
 
-          <p>Get to know your goals and audience.</p>
+          <p>
+            We'll talk about your business, your audience,
+            your goals, accessibility needs and what makes
+            your project unique.
+          </p>
 
         </li>
 
         <li>
 
-          <span>02</span>
+          <span aria-hidden="true">02</span>
 
           <h3>Design</h3>
 
-          <p>Find a creative direction that feels like you.</p>
+          <p>
+            I'll establish a creative direction, visual
+            identity for the website and page structure
+            with usability, readability and your audience
+            in mind.
+          </p>
 
         </li>
 
         <li>
 
-          <span>03</span>
+          <span aria-hidden="true">03</span>
 
           <h3>Build</h3>
 
-          <p>Bring the approved design to life.</p>
+          <p>
+            Your approved design comes to life through
+            custom development, responsive layouts,
+            semantic structure and thoughtfully integrated
+            functionality.
+          </p>
 
         </li>
 
         <li>
 
-          <span>04</span>
+          <span aria-hidden="true">04</span>
 
           <h3>Refine</h3>
 
-          <p>Review, test and make final adjustments.</p>
+          <p>
+            We'll review the website together, make
+            agreed-upon revisions and test functionality,
+            usability and accessibility across devices.
+          </p>
 
         </li>
 
         <li>
 
-          <span>05</span>
+          <span aria-hidden="true">05</span>
 
           <h3>Launch</h3>
 
-          <p>Get your new website ready for the world.</p>
+          <p>
+            I'll help configure your domain, publish
+            your website and provide the information
+            you need to confidently move forward.
+          </p>
 
         </li>
 
@@ -795,14 +1841,797 @@
     </section>
 
     <!-- =================================
-         CONTACT & PROJECT INQUIRY
+         FREQUENTLY ASKED QUESTIONS
     ================================== -->
 
-    <section class="contact section" id="contact">
+    <section class="faq section"
+             id="faq"
+             aria-labelledby="faq-title">
 
       <div class="edition">
 
-        <span>05 / Get in touch</span>
+        <span>07 / The little details</span>
+
+        <span>Good things to know</span>
+
+      </div>
+
+      <div class="section-intro">
+
+        <h2 id="faq-title">
+
+          A little<br>
+
+          <em>more clarity.</em>
+
+        </h2>
+
+        <p>
+          Investing in a website is a big decision.
+          Here are a few things you might be wondering
+          before we get started.
+        </p>
+
+      </div>
+
+      <div class="service-list faq-list">
+
+        <!-- FAQ 01 -->
+
+        <details>
+
+          <summary>
+
+            <span aria-hidden="true">01</span>
+
+            <span class="accordion-title">
+
+              Why hire a designer instead of using a website builder?
+
+            </span>
+
+            <span class="plus" aria-hidden="true"></span>
+
+          </summary>
+
+          <div class="service-copy">
+
+            <p>
+              Website builders can be a great option for
+              people who want to create and manage their
+              own websites. Working with a designer offers
+              a different experience.
+            </p>
+
+            <p>
+              Instead of spending your time learning
+              design principles, organizing layouts,
+              configuring technical settings and
+              troubleshooting issues, you receive a
+              personalized website shaped around your
+              brand, audience and goals.
+            </p>
+
+            <p>
+              It's a complete creative and technical
+              service, allowing you to focus on
+              running your business.
+            </p>
+
+          </div>
+
+        </details>
+
+        <!-- FAQ 02 -->
+
+        <details>
+
+          <summary>
+
+            <span aria-hidden="true">02</span>
+
+            <span class="accordion-title">
+
+              How much does a custom website cost?
+
+            </span>
+
+            <span class="plus" aria-hidden="true"></span>
+
+          </summary>
+
+          <div class="service-copy">
+
+            <p>
+              Business website projects start at $500.
+              More comprehensive websites start at $850,
+              with expanded projects starting at $1,250.
+            </p>
+
+            <p>
+              Every project receives a personalized
+              proposal and quote based on the amount
+              of design, development, content and
+              functionality required.
+            </p>
+
+            <a href="#investment">
+
+              Explore starting packages
+
+              <svg class="brand-icon"
+                   aria-hidden="true"
+                   focusable="false">
+
+                <use href="#icon-arrow"/>
+
+              </svg>
+
+            </a>
+
+          </div>
+
+        </details>
+
+        <!-- FAQ 03 -->
+
+        <details>
+
+          <summary>
+
+            <span aria-hidden="true">03</span>
+
+            <span class="accordion-title">
+
+              What am I actually paying for?
+
+            </span>
+
+            <span class="plus" aria-hidden="true"></span>
+
+          </summary>
+
+          <div class="service-copy">
+
+            <p>
+              Your investment covers much more than
+              the finished website. Depending on your
+              selected package, it includes discovery,
+              creative strategy, custom visual design,
+              development, responsive layouts, basic
+              search optimization, accessibility
+              considerations, testing, revisions
+              and technical launch assistance.
+            </p>
+
+            <p>
+              You're investing in a thoughtful process
+              and a website built around the specific
+              needs of your project.
+            </p>
+
+          </div>
+
+        </details>
+
+        <!-- FAQ 04 -->
+
+        <details>
+
+          <summary>
+
+            <span aria-hidden="true">04</span>
+
+            <span class="accordion-title">
+
+              How long does a website take?
+
+            </span>
+
+            <span class="plus" aria-hidden="true"></span>
+
+          </summary>
+
+          <div class="service-copy">
+
+            <p>
+              Most standard website projects are
+              estimated to take four to six weeks.
+              Your specific timeline depends on
+              the project scope, availability,
+              content delivery and client feedback.
+            </p>
+
+            <p>
+              A personalized timeline will be
+              established before your project begins.
+            </p>
+
+          </div>
+
+        </details>
+
+        <!-- FAQ 05 -->
+
+        <details>
+
+          <summary>
+
+            <span aria-hidden="true">05</span>
+
+            <span class="accordion-title">
+
+              Will I own my website?
+
+            </span>
+
+            <span class="plus" aria-hidden="true"></span>
+
+          </summary>
+
+          <div class="service-copy">
+
+            <p>
+              Yes. Once your final payment is complete,
+              ownership of the agreed-upon custom
+              website deliverables is transferred
+              to you, subject to the project agreement
+              and any applicable third-party licenses.
+            </p>
+
+            <p>
+              Your domain and relevant hosting accounts
+              can be registered in your name so your
+              business maintains control over its
+              online presence.
+            </p>
+
+          </div>
+
+        </details>
+
+        <!-- FAQ 06 -->
+
+        <details>
+
+          <summary>
+
+            <span aria-hidden="true">06</span>
+
+            <span class="accordion-title">
+
+              Are there monthly or yearly fees?
+
+            </span>
+
+            <span class="plus" aria-hidden="true"></span>
+
+          </summary>
+
+          <div class="service-copy">
+
+            <p>
+              Website design and development are
+              one-time project investments. Domain
+              registration, hosting and certain
+              third-party services may require
+              separate recurring payments.
+            </p>
+
+            <p>
+              I aim to recommend cost-effective
+              solutions based on your needs.
+              Optional maintenance plans are available,
+              but are not required to hire me.
+            </p>
+
+          </div>
+
+        </details>
+
+        <!-- FAQ 07 -->
+
+        <details>
+
+          <summary>
+
+            <span aria-hidden="true">07</span>
+
+            <span class="accordion-title">
+
+              Will my website appear on Google?
+
+            </span>
+
+            <span class="plus" aria-hidden="true"></span>
+
+          </summary>
+
+          <div class="service-copy">
+
+            <p>
+              Website packages include foundational
+              search engine optimization, such as
+              descriptive page titles, metadata,
+              organized content and mobile-friendly
+              layouts.
+            </p>
+
+            <p>
+              These practices help search engines
+              understand your website. However,
+              indexing, search rankings, traffic and
+              customer inquiries cannot be guaranteed.
+            </p>
+
+          </div>
+
+        </details>
+
+        <!-- FAQ 08 -->
+
+        <details>
+
+          <summary>
+
+            <span aria-hidden="true">08</span>
+
+            <span class="accordion-title">
+
+              Do I need to provide photos and written content?
+
+            </span>
+
+            <span class="plus" aria-hidden="true"></span>
+
+          </summary>
+
+          <div class="service-copy">
+
+            <p>
+              Providing your existing logo, business
+              information, service descriptions and
+              photographs helps ensure your website
+              accurately represents you.
+            </p>
+
+            <p>
+              Content organization and copy assistance
+              can be included depending on your package.
+              Additional photography or extensive
+              content creation may be quoted separately.
+            </p>
+
+            <p>
+              Clients are responsible for ensuring they
+              have permission to use the content and
+              materials they provide.
+            </p>
+
+          </div>
+
+        </details>
+
+        <!-- FAQ 09 -->
+
+        <details>
+
+          <summary>
+
+            <span aria-hidden="true">09</span>
+
+            <span class="accordion-title">
+
+              How does payment work?
+
+            </span>
+
+            <span class="plus" aria-hidden="true"></span>
+
+          </summary>
+
+          <div class="service-copy">
+
+            <p>
+              A 50% deposit is required after your
+              proposal and project agreement are
+              approved. This reserves your project
+              and allows the design process to begin.
+            </p>
+
+            <p>
+              The remaining balance is due following
+              final approval and before the website
+              is launched or transferred.
+            </p>
+
+          </div>
+
+        </details>
+
+        <!-- FAQ 10 -->
+
+        <details>
+
+          <summary>
+
+            <span aria-hidden="true">10</span>
+
+            <span class="accordion-title">
+
+              Do you work with clients outside Montana?
+
+            </span>
+
+            <span class="plus" aria-hidden="true"></span>
+
+          </summary>
+
+          <div class="service-copy">
+
+            <p>
+              Absolutely! Sophie-O Design Studio
+              is based in Montana, but projects
+              can be completed remotely.
+            </p>
+
+            <p>
+              Whether you're a local small business
+              or an independent creative somewhere
+              entirely different, I'd love to hear
+              what you're dreaming up.
+            </p>
+
+          </div>
+
+        </details>
+
+        <!-- FAQ 11: ACCESSIBILITY -->
+
+        <details>
+
+          <summary>
+
+            <span aria-hidden="true">11</span>
+
+            <span class="accordion-title">
+
+              Will my website be accessible?
+
+            </span>
+
+            <span class="plus" aria-hidden="true"></span>
+
+          </summary>
+
+          <div class="service-copy">
+
+            <p>
+              Accessibility is a fundamental consideration
+              throughout my design and development process.
+              Every website package includes foundational
+              accessibility practices and pre-launch checks.
+            </p>
+
+            <p>
+              I aim to follow the Web Content Accessibility
+              Guidelines (WCAG) 2.2 Level AA, including
+              readable typography, appropriate color contrast,
+              keyboard navigation, meaningful image descriptions,
+              accessible forms and reduced-motion considerations.
+            </p>
+
+            <p>
+              Accessibility is an ongoing responsibility.
+              Future content updates, third-party integrations
+              and changes to your website can affect its
+              accessibility.
+            </p>
+
+            <p>
+              Accessibility checks are not a legal certification
+              or a guarantee of compliance with every applicable
+              accessibility law. Specialized compliance
+              requirements or independent audits should be
+              discussed during project planning.
+            </p>
+
+            <a href="#accessibility">
+
+              Read my accessibility commitment
+
+              <svg class="brand-icon"
+                   aria-hidden="true"
+                   focusable="false">
+
+                <use href="#icon-arrow"/>
+
+              </svg>
+
+            </a>
+
+          </div>
+
+        </details>
+
+        <!-- FAQ 12: ONGOING SUPPORT -->
+
+        <details>
+
+          <summary>
+
+            <span aria-hidden="true">12</span>
+
+            <span class="accordion-title">
+
+              What happens after my website launches?
+
+            </span>
+
+            <span class="plus" aria-hidden="true"></span>
+
+          </summary>
+
+          <div class="service-copy">
+
+            <p>
+              Every website package includes a specified
+              period of post-launch technical support
+              for issues related to the original
+              agreed-upon website development.
+            </p>
+
+            <p>
+              You'll receive relevant website access,
+              agreed deliverables and information about
+              managing your domain and hosting accounts.
+            </p>
+
+            <p>
+              Ongoing maintenance is optional. New pages,
+              additional features and larger content
+              changes can be arranged separately.
+            </p>
+
+          </div>
+
+        </details>
+
+      </div>
+
+    </section>
+
+    <!-- =================================
+         INCLUSIVE DESIGN & ACCESSIBILITY
+    ================================== -->
+
+    <section class="about section"
+             id="accessibility"
+             aria-labelledby="accessibility-title">
+
+      <div class="edition">
+
+        <span>08 / Inclusive by intention</span>
+
+        <span>Design for everyone</span>
+
+      </div>
+
+      <div class="section-intro">
+
+        <h2 id="accessibility-title">
+
+          Different by design.<br>
+
+          <em>Inclusive by intention.</em>
+
+        </h2>
+
+        <p>
+          Good design considers the people who use it.
+          Accessibility should be part of the creative
+          process, not an afterthought.
+        </p>
+
+      </div>
+
+      <div class="value-grid">
+
+        <article class="value-item">
+
+          <div class="value-number">
+
+            <span aria-hidden="true">01 /</span>
+
+            <svg class="brand-icon"
+                 aria-hidden="true"
+                 focusable="false">
+
+              <use href="#icon-star"/>
+
+            </svg>
+
+          </div>
+
+          <h3>Perceivable.</h3>
+
+          <p>
+            Information should be presented in ways
+            people can perceive, including readable
+            text, sufficient contrast and meaningful
+            alternatives for visual content.
+          </p>
+
+        </article>
+
+        <article class="value-item">
+
+          <div class="value-number">
+
+            <span aria-hidden="true">02 /</span>
+
+            <svg class="brand-icon"
+                 aria-hidden="true"
+                 focusable="false">
+
+              <use href="#icon-star"/>
+
+            </svg>
+
+          </div>
+
+          <h3>Operable.</h3>
+
+          <p>
+            Navigation and interactive features should
+            be usable with keyboards, touchscreens
+            and other assistive technologies.
+          </p>
+
+        </article>
+
+        <article class="value-item">
+
+          <div class="value-number">
+
+            <span aria-hidden="true">03 /</span>
+
+            <svg class="brand-icon"
+                 aria-hidden="true"
+                 focusable="false">
+
+              <use href="#icon-star"/>
+
+            </svg>
+
+          </div>
+
+          <h3>Understandable.</h3>
+
+          <p>
+            Clear instructions, predictable navigation
+            and meaningful feedback help people
+            interact with a website confidently.
+          </p>
+
+        </article>
+
+        <article class="value-item">
+
+          <div class="value-number">
+
+            <span aria-hidden="true">04 /</span>
+
+            <svg class="brand-icon"
+                 aria-hidden="true"
+                 focusable="false">
+
+              <use href="#icon-star"/>
+
+            </svg>
+
+          </div>
+
+          <h3>Robust.</h3>
+
+          <p>
+            Thoughtful technical development helps
+            websites work with different browsers,
+            devices and assistive technologies.
+          </p>
+
+        </article>
+
+      </div>
+
+      <!-- ACCESSIBILITY STATEMENT -->
+
+      <div class="accessibility-statement">
+
+        <h3>My accessibility commitment.</h3>
+
+        <p>
+          Sophie-O Design Studio is committed to improving
+          the accessibility and usability of this website
+          for people with diverse abilities and needs.
+        </p>
+
+        <p>
+          My goal is to align this website with the
+          Web Content Accessibility Guidelines
+          (WCAG) 2.2 Level AA.
+        </p>
+
+        <p>
+          This website incorporates accessibility features
+          including keyboard navigation, semantic page
+          structure, labeled form fields, visible focus
+          indicators, responsive layouts and support for
+          reduced-motion preferences.
+        </p>
+
+        <p>
+          Accessibility improvements and testing are ongoing.
+          Full conformance has not yet been independently
+          established, and some content or third-party
+          services may present accessibility barriers.
+        </p>
+
+        <h3>Feedback and assistance.</h3>
+
+        <p>
+          If you experience difficulty accessing this
+          website, need information in an alternative
+          format or have suggestions for improving
+          accessibility, I welcome your feedback.
+        </p>
+
+        <p>
+          Please email
+
+          <a href="mailto:hello@sophieostudio.com?subject=Website%20Accessibility%20Feedback">
+
+            hello@sophieostudio.com
+
+          </a>
+
+          with a description of the issue and, if possible,
+          the page or feature you were trying to access.
+        </p>
+
+        <p>
+          I will make reasonable efforts to address
+          accessibility concerns and provide assistance.
+          You do not need to disclose a disability or
+          medical information to request help.
+        </p>
+
+        <p>
+
+          <a href="https://www.w3.org/TR/WCAG22/">
+
+            Read the Web Content Accessibility Guidelines (WCAG) 2.2.
+
+          </a>
+
+        </p>
+
+      </div>
+
+    </section>
+
+    <!-- =================================
+         CONTACT & PROJECT INQUIRY
+    ================================== -->
+
+    <section class="contact section"
+             id="contact"
+             aria-labelledby="contact-title">
+
+      <div class="edition">
+
+        <span>09 / Get in touch</span>
+
         <span>Let's make something</span>
 
       </div>
@@ -811,19 +2640,26 @@
 
         <div>
 
-          <h2>
+          <h2 id="contact-title">
 
             Let's make<br>
+
             something<br>
+
             <em>different.</em>
 
           </h2>
 
           <p>
+            Whether you're starting something new,
+            growing an existing business or celebrating
+            a meaningful moment, I'd love to help
+            bring your vision to life.
+          </p>
 
-            Tell me a little about your idea.
-            I'd love to hear what you're dreaming up.
-
+          <p>
+            Tell me a little about your project
+            and we'll explore the possibilities together.
           </p>
 
           <a href="mailto:hello@sophieostudio.com">
@@ -832,27 +2668,92 @@
 
           </a>
 
+          <div class="contact-next-steps">
+
+            <h3 class="micro">What happens next?</h3>
+
+            <ol role="list">
+
+              <li>Submit your project inquiry.</li>
+
+              <li>We'll discuss your ideas and goals.</li>
+
+              <li>Receive a personalized proposal and quote.</li>
+
+            </ol>
+
+            <p>
+              No pressure. Just the beginning
+              of a creative conversation.
+            </p>
+
+          </div>
+
+          <div class="contact-next-steps">
+
+            <h3 class="micro">Need another way to get in touch?</h3>
+
+            <p>
+              If the inquiry form is difficult to use,
+              you're welcome to contact me directly
+              by email. Alternative communication
+              arrangements can be discussed based
+              on your needs.
+            </p>
+
+          </div>
+
         </div>
 
-        <!-- PROJECT INQUIRY FORM -->
+        <!-- =================================
+             ACCESSIBLE PROJECT INQUIRY FORM
+        ================================== -->
 
         <form id="inquiry"
               action="https://formspree.io/f/xgayeqqo"
-              method="POST">
+              method="POST"
+              aria-labelledby="inquiry-title"
+              aria-describedby="inquiry-instructions inquiry-privacy">
+
+          <h3 id="inquiry-title" class="sr-only">
+
+            Project inquiry form
+
+          </h3>
+
+          <p id="inquiry-instructions">
+
+            Fields marked with an asterisk (*) are required.
+            All other fields are optional.
+
+          </p>
 
           <input type="hidden"
                  name="_subject"
                  value="New Sophie-O Studio Project Inquiry">
 
-          <label for="name">Your name *</label>
+          <!-- NAME -->
+
+          <label for="name">
+
+            Your name <span aria-hidden="true">*</span>
+
+          </label>
 
           <input id="name"
+                 type="text"
                  name="name"
                  autocomplete="name"
                  placeholder="First and last name"
                  required>
 
-          <label for="email">Your email *</label>
+          <!-- EMAIL -->
+
+          <label for="email">
+
+            Your email <span aria-hidden="true">*</span>
+
+          </label>
 
           <input id="email"
                  type="email"
@@ -861,63 +2762,243 @@
                  placeholder="you@example.com"
                  required>
 
+          <!-- BUSINESS NAME -->
+
           <label for="business">
+
             Business or organization name
+
           </label>
 
           <input id="business"
+                 type="text"
                  name="business"
                  autocomplete="organization"
                  placeholder="If applicable">
 
+          <!-- EXISTING WEBSITE -->
+
+          <label for="website">
+
+            Current website
+
+          </label>
+
+          <input id="website"
+                 type="url"
+                 name="website"
+                 autocomplete="url"
+                 placeholder="https://example.com"
+                 aria-describedby="website-hint">
+
+          <small id="website-hint">
+
+            Include https:// at the beginning of your website
+            address, if applicable.
+
+          </small>
+
+          <!-- SERVICE SELECTION -->
+
           <label for="service">
-            What are you looking for? *
+
+            What are you looking for?
+
+            <span aria-hidden="true">*</span>
+
           </label>
 
           <select id="service" name="service" required>
 
             <option value="">Choose a service</option>
-            <option>Custom website design</option>
-            <option>Wedding or event website</option>
-            <option>Website redesign</option>
-            <option>Website maintenance</option>
-            <option>Something else</option>
+
+            <option value="The Essential — Custom website">
+
+              The Essential — Custom website
+
+            </option>
+
+            <option value="The Signature — Custom website">
+
+              The Signature — Custom website
+
+            </option>
+
+            <option value="The Elevated — Custom website">
+
+              The Elevated — Custom website
+
+            </option>
+
+            <option value="Wedding or event website">
+
+              Wedding or event website
+
+            </option>
+
+            <option value="Website redesign">
+
+              Website redesign
+
+            </option>
+
+            <option value="Website maintenance">
+
+              Website maintenance
+
+            </option>
+
+            <option value="Something else">
+
+              Something else
+
+            </option>
+
+            <option value="I'm not sure yet">
+
+              I'm not sure yet
+
+            </option>
 
           </select>
 
+          <!-- PROJECT BUDGET -->
+
           <label for="budget">
-            Estimated project budget
+
+            Estimated project investment
+
           </label>
 
-          <select id="budget" name="budget">
+          <select id="budget"
+                  name="budget"
+                  aria-describedby="budget-hint">
 
             <option value="">Choose a budget range</option>
+
             <option>Under $500</option>
-            <option>$500 - $1,000</option>
-            <option>$1,000 - $2,000</option>
-            <option>$2,000 - $5,000</option>
+
+            <option>$500 - $849</option>
+
+            <option>$850 - $1,249</option>
+
+            <option>$1,250 - $2,499</option>
+
+            <option>$2,500 - $4,999</option>
+
             <option>$5,000+</option>
+
             <option>I'm not sure yet</option>
 
           </select>
 
+          <small id="budget-hint">
+
+            Custom business websites start at $500.
+            Your selection is not a payment commitment.
+
+          </small>
+
+          <!-- PROJECT TIMELINE -->
+
           <label for="timeline">
+
             Desired launch date
+
           </label>
 
           <input id="timeline"
+                 type="text"
                  name="timeline"
                  placeholder="When are you hoping to launch?">
 
+          <!-- PROJECT GOALS -->
+
+          <label for="goals">
+
+            What would you like your website to accomplish?
+
+          </label>
+
+          <select id="goals" name="goals">
+
+            <option value="">Choose your main goal</option>
+
+            <option>
+
+              Establish a professional online presence
+
+            </option>
+
+            <option>Generate customer inquiries</option>
+
+            <option>Showcase my services or portfolio</option>
+
+            <option>Refresh an existing website</option>
+
+            <option>Share event information</option>
+
+            <option>Grow my business</option>
+
+            <option>Improve website accessibility</option>
+
+            <option>Something else</option>
+
+          </select>
+
+          <!-- PROJECT DESCRIPTION -->
+
           <label for="message">
-            Tell me about your project *
+
+            Tell me about your project
+
+            <span aria-hidden="true">*</span>
+
           </label>
 
           <textarea id="message"
                     name="message"
                     rows="5"
+                    aria-describedby="message-hint"
                     placeholder="Your vision, goals, ideas and inspiration..."
                     required></textarea>
+
+          <small id="message-hint">
+
+            Share any important features, design ideas
+            or accessibility requirements for your project.
+            Please do not include passwords, payment details
+            or sensitive personal information.
+
+          </small>
+
+          <!-- REFERRAL SOURCE -->
+
+          <label for="referral">
+
+            How did you hear about Sophie-O?
+
+          </label>
+
+          <select id="referral" name="referral">
+
+            <option value="">Select an option</option>
+
+            <option>Instagram</option>
+
+            <option>Facebook</option>
+
+            <option>Google search</option>
+
+            <option>Friend or family referral</option>
+
+            <option>Local business referral</option>
+
+            <option>Other</option>
+
+          </select>
+
+          <!-- SPAM PREVENTION -->
 
           <input type="text"
                  name="_gotcha"
@@ -925,23 +3006,277 @@
                  tabindex="-1"
                  autocomplete="off">
 
+          <!-- FORM PRIVACY NOTICE -->
+
+          <small id="inquiry-privacy">
+
+            Your inquiry information is submitted through
+            Formspree and used to review and respond to
+            your project request.
+
+            <a href="#privacy">
+
+              Read more about inquiry privacy.
+
+            </a>
+
+          </small>
+
+          <!-- SUBMIT BUTTON -->
+
           <button class="hero-button" type="submit">
+
             Let's create something
-            <svg class="brand-icon" aria-hidden="true">
+
+            <svg class="brand-icon"
+                 aria-hidden="true"
+                 focusable="false">
+
               <use href="#icon-arrow"/>
+
             </svg>
+
           </button>
 
-          <small>
-            Your information will only be used to respond
-            to your project inquiry.
-          </small>
+          <!-- ACCESSIBLE LIVE STATUS REGION -->
 
           <p id="form-status"
              role="status"
-             aria-live="polite"></p>
+             aria-live="polite"
+             aria-atomic="true"></p>
+
+          <!-- FALLBACK INFORMATION -->
+
+          <noscript>
+
+            <p>
+              JavaScript is disabled. You can submit this
+              form using its standard submission method,
+              or email
+
+              <a href="mailto:hello@sophieostudio.com">
+
+                hello@sophieostudio.com
+
+              </a>
+
+              directly.
+
+            </p>
+
+          </noscript>
 
         </form>
+
+      </div>
+
+    </section>
+
+    <!-- =================================
+         INQUIRY PRIVACY NOTICE
+    ================================== -->
+
+    <section class="faq section"
+             id="privacy"
+             aria-labelledby="privacy-title">
+
+      <div class="edition">
+
+        <span>10 / Your information</span>
+
+        <span>Privacy matters</span>
+
+      </div>
+
+      <div class="section-intro">
+
+        <h2 id="privacy-title">
+
+          Your information.<br>
+
+          <em>Handled with care.</em>
+
+        </h2>
+
+        <p>
+          A little transparency about the information
+          you share when contacting Sophie-O Design Studio.
+        </p>
+
+      </div>
+
+      <div class="service-list faq-list">
+
+        <details>
+
+          <summary>
+
+            <span aria-hidden="true">01</span>
+
+            <span class="accordion-title">
+
+              What information is collected?
+
+            </span>
+
+            <span class="plus" aria-hidden="true"></span>
+
+          </summary>
+
+          <div class="service-copy">
+
+            <p>
+              When you submit a project inquiry, you
+              provide information such as your name,
+              email address, project description and
+              any optional details you choose to share.
+            </p>
+
+            <p>
+              This information is used to understand
+              your request, communicate with you and
+              prepare potential project proposals.
+            </p>
+
+            <p>
+              Please do not submit passwords, payment
+              card details or sensitive personal information
+              through the project inquiry form.
+            </p>
+
+          </div>
+
+        </details>
+
+        <details>
+
+          <summary>
+
+            <span aria-hidden="true">02</span>
+
+            <span class="accordion-title">
+
+              How is my inquiry submitted?
+
+            </span>
+
+            <span class="plus" aria-hidden="true"></span>
+
+          </summary>
+
+          <div class="service-copy">
+
+            <p>
+              The project inquiry form uses Formspree,
+              a third-party form processing service,
+              to deliver submitted information.
+            </p>
+
+            <p>
+              Formspree processes information in accordance
+              with its own privacy practices and terms.
+            </p>
+
+            <p>
+
+              <a href="https://formspree.io/legal/privacy-policy/">
+
+                Read Formspree's privacy policy.
+
+              </a>
+
+            </p>
+
+          </div>
+
+        </details>
+
+        <details>
+
+          <summary>
+
+            <span aria-hidden="true">03</span>
+
+            <span class="accordion-title">
+
+              Does this website use third-party services?
+
+            </span>
+
+            <span class="plus" aria-hidden="true"></span>
+
+          </summary>
+
+          <div class="service-copy">
+
+            <p>
+              This website uses third-party services
+              to support its operation, including
+              website hosting, form processing and
+              externally hosted typography.
+            </p>
+
+            <p>
+              These providers may process technical
+              information, such as IP addresses or
+              browser information, as part of delivering
+              their services.
+            </p>
+
+            <p>
+              The website also contains links to external
+              websites. Those websites have their own
+              privacy and accessibility practices.
+            </p>
+
+          </div>
+
+        </details>
+
+        <details>
+
+          <summary>
+
+            <span aria-hidden="true">04</span>
+
+            <span class="accordion-title">
+
+              Who can I contact with privacy questions?
+
+            </span>
+
+            <span class="plus" aria-hidden="true"></span>
+
+          </summary>
+
+          <div class="service-copy">
+
+            <p>
+              If you have questions about information
+              you've submitted or would like to request
+              access, correction or deletion of your
+              inquiry information, please contact me.
+            </p>
+
+            <p>
+
+              <a href="mailto:hello@sophieostudio.com?subject=Privacy%20Inquiry">
+
+                Contact Sophie-O Design Studio about privacy.
+
+              </a>
+
+            </p>
+
+            <p>
+              Requests will be considered in accordance
+              with applicable requirements and any
+              legitimate recordkeeping obligations.
+            </p>
+
+          </div>
+
+        </details>
 
       </div>
 
@@ -960,9 +3295,13 @@
       <span>THOUGHTFUL DESIGN FOR BIGGER IDEAS.</span>
 
       <span class="footer-star" aria-hidden="true">
-        <svg class="brand-icon">
+
+        <svg class="brand-icon" focusable="false">
+
           <use href="#icon-star"/>
+
         </svg>
+
       </span>
 
     </div>
@@ -971,7 +3310,9 @@
 
       <div class="footer-identity">
 
-        <a class="footer-wordmark" href="index.html">
+        <a class="footer-wordmark"
+           href="index.html"
+           aria-label="Sophie-O Design Studio home">
 
           <img src="images/sophie-o-logo.svg"
                alt="Sophie-O Design Studio">
@@ -979,6 +3320,18 @@
         </a>
 
         <p>Montana based. Creating everywhere.</p>
+
+        <p>
+
+          Independent website design &amp; development.
+
+        </p>
+
+        <p>
+
+          Different by design. Inclusive by intention.
+
+        </p>
 
       </div>
 
@@ -988,21 +3341,47 @@
            aria-label="Footer navigation">
 
         <a href="#work">Work</a>
+
         <a href="#about">Studio</a>
+
         <a href="#services">Services</a>
+
+        <a href="#investment">Investment</a>
+
+        <a href="#process">Process</a>
+
+        <a href="#faq">FAQs</a>
+
         <a href="#contact">Contact</a>
+
+        <a href="#accessibility">
+
+          Accessibility
+
+        </a>
+
+        <a href="#privacy">
+
+          Inquiry privacy
+
+        </a>
 
       </nav>
 
-      <!-- SOCIAL LINKS -->
+      <!-- CONTACT & SOCIAL LINKS -->
 
       <div class="footer-social">
 
         <a href="mailto:hello@sophieostudio.com">
 
           Email
-          <svg class="brand-icon" aria-hidden="true">
+
+          <svg class="brand-icon"
+               aria-hidden="true"
+               focusable="false">
+
             <use href="#icon-arrow"/>
+
           </svg>
 
         </a>
@@ -1012,8 +3391,19 @@
            rel="noopener noreferrer">
 
           Instagram
-          <svg class="brand-icon" aria-hidden="true">
+
+          <span class="sr-only">
+
+            — opens in a new tab
+
+          </span>
+
+          <svg class="brand-icon"
+               aria-hidden="true"
+               focusable="false">
+
             <use href="#icon-arrow"/>
+
           </svg>
 
         </a>
@@ -1027,10 +3417,17 @@
       <span>© 2026 SOPHIE-O DESIGN STUDIO</span>
 
       <a href="#main">
-        Back to top
-        <svg class="brand-icon" aria-hidden="true">
+
+        Back to main content
+
+        <svg class="brand-icon"
+             aria-hidden="true"
+             focusable="false">
+
           <use href="#icon-up"/>
+
         </svg>
+
       </a>
 
     </div>
