@@ -4463,3 +4463,732 @@ body.motion-paused .creative-hero .seal > svg {
 /* =================================
    END OF CREATIVE HERO STYLING
 ================================= */
+
+/* =================================
+   SOPHIE-O DESIGN STUDIO
+   THE CREATIVE ARCHIVE
+================================= */
+
+.creative-work {
+  background: var(--cream);
+  color: var(--charcoal);
+}
+
+/* =================================
+   ARCHIVE INTRODUCTION
+================================= */
+
+.creative-work .archive-intro {
+  align-items: flex-end;
+  margin-bottom: clamp(40px, 6vw, 80px);
+}
+
+.archive-heading {
+  min-width: 0;
+}
+
+.archive-kicker {
+  display: block;
+  color: var(--cherry, #A51F40);
+  font-size: .75rem;
+  font-weight: 600;
+  letter-spacing: 1.5px;
+  margin-bottom: 20px;
+}
+
+.archive-heading h2 {
+  font-size: clamp(3.5rem, 9vw, 8rem);
+  line-height: .95;
+  letter-spacing: -.055em;
+  overflow-wrap: anywhere;
+}
+
+.archive-heading h2 em {
+  color: var(--cherry, #A51F40);
+}
+
+.archive-introduction {
+  max-width: 360px;
+  min-width: 0;
+}
+
+.archive-introduction p {
+  font-size: 1rem;
+  line-height: 1.75;
+}
+
+.archive-introduction p:first-child {
+  font-family: var(--serif);
+  font-size: clamp(1.5rem, 2.5vw, 2.25rem);
+  color: var(--burgundy);
+  line-height: 1.2;
+  margin-bottom: 15px;
+}
+
+/* =================================
+   EXPERIMENTAL PORTFOLIO GRID
+================================= */
+
+.creative-work .archive-grid {
+  display: grid;
+  grid-template-columns:
+    minmax(0, 1.08fr)
+    minmax(0, .92fr);
+  align-items: start;
+  column-gap: clamp(20px, 5vw, 75px);
+  row-gap: clamp(40px, 7vw, 100px);
+  max-width: 1400px;
+  margin-inline: auto;
+}
+
+.creative-work .archive-project {
+  min-width: 0;
+  margin: 0;
+}
+
+.creative-work .archive-featured {
+  grid-column: 1 / -1;
+}
+
+.creative-work .archive-cats {
+  margin-top: 70px;
+}
+
+/* =================================
+   INDIVIDUAL PROJECT COLOR PALETTES
+================================= */
+
+.archive-missoula {
+  --project-bg: #D6DFDA;
+  --project-ink: #364C40;
+  --project-line: rgba(54, 76, 64, .4);
+}
+
+.archive-wedding {
+  --project-bg: #E4E7EB;
+  --project-ink: #574652;
+  --project-line: rgba(87, 70, 82, .4);
+}
+
+.archive-cats {
+  --project-bg: #EBD2DA;
+  --project-ink: #755260;
+  --project-line: rgba(117, 82, 96, .4);
+}
+
+.archive-studio {
+  --project-bg: #A51F40;
+  --project-ink: #FAF7F4;
+  --project-line: rgba(250, 247, 244, .5);
+}
+
+/* =================================
+   PROJECT CARD
+================================= */
+
+.archive-card {
+  background: var(--project-bg);
+  color: var(--project-ink);
+  padding: clamp(22px, 4vw, 55px);
+  min-width: 0;
+  position: relative;
+  overflow-wrap: anywhere;
+}
+
+.archive-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-bottom: clamp(15px, 3vw, 35px);
+  padding-bottom: 18px;
+  border-bottom: 1px solid var(--project-line);
+}
+
+.archive-number {
+  font-family: var(--serif);
+  font-size: clamp(3rem, 7vw, 7rem);
+  font-weight: 500;
+  line-height: .9;
+  letter-spacing: -.06em;
+  color: var(--project-ink);
+}
+
+.archive-category {
+  font-size: .6875rem;
+  font-weight: 500;
+  letter-spacing: 1.2px;
+  line-height: 1.6;
+  text-transform: uppercase;
+}
+
+/* =================================
+   PROJECT IMAGERY
+================================= */
+
+.creative-work .archive-project .portfolio-image {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 100%;
+  min-width: 0;
+  max-height: none;
+  aspect-ratio: 4 / 3;
+  background: transparent;
+  padding: clamp(8px, 2vw, 30px);
+  overflow: hidden;
+}
+
+.creative-work .archive-featured .portfolio-image {
+  aspect-ratio: 16 / 9;
+  padding: clamp(15px, 3vw, 50px);
+}
+
+.creative-work .archive-project .portfolio-image img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  max-width: 850px;
+  object-fit: contain;
+  transition: transform .35s ease;
+}
+
+.creative-work a.portfolio-image:hover img,
+.creative-work a.portfolio-image:focus-visible img {
+  transform: scale(1.035);
+}
+
+/* =================================
+   PROJECT INFORMATION
+================================= */
+
+.creative-work .archive-project .portfolio-details {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 20px;
+  padding: 25px 0 0;
+  border-top: 1px solid var(--project-line);
+  border-bottom: 0;
+}
+
+.archive-project-info {
+  min-width: 0;
+  max-width: 650px;
+}
+
+.creative-work .archive-project .micro {
+  display: block;
+  color: var(--project-ink);
+  font-size: .6875rem;
+  line-height: 1.6;
+  margin-bottom: 12px;
+}
+
+.creative-work .archive-project h3 {
+  font-family: var(--serif);
+  font-size: clamp(2.25rem, 4.5vw, 4.25rem);
+  color: var(--project-ink);
+  line-height: 1.05;
+  letter-spacing: -.035em;
+  margin-bottom: 15px;
+  overflow-wrap: anywhere;
+}
+
+.creative-work .archive-featured h3 {
+  font-size: clamp(2.75rem, 6vw, 5.5rem);
+}
+
+.creative-work .archive-project .archive-description {
+  font-size: 1rem;
+  color: var(--project-ink);
+  line-height: 1.75;
+  max-width: 550px;
+}
+
+/* =================================
+   PROJECT DISCIPLINE TAGS
+================================= */
+
+.archive-tags {
+  list-style: none;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  padding: 0;
+  margin-top: 20px;
+}
+
+.archive-tags li {
+  border: 1px solid var(--project-ink);
+  border-radius: 40px;
+  padding: 5px 12px;
+  color: var(--project-ink);
+  font-size: .75rem;
+  line-height: 1.5;
+}
+
+/* =================================
+   PROJECT NAVIGATION
+================================= */
+
+.creative-work .archive-project .portfolio-arrow {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: clamp(44px, 6vw, 75px);
+  height: auto;
+  min-height: 44px;
+  aspect-ratio: 1;
+  flex-shrink: 0;
+  border: 1px solid var(--project-ink);
+  border-radius: 50%;
+  color: var(--project-ink);
+  transition: transform .25s ease;
+}
+
+.creative-work .archive-project .portfolio-arrow svg {
+  width: 28px;
+  height: 28px;
+  max-width: 28px;
+  max-height: 28px;
+}
+
+.creative-work .archive-project .portfolio-arrow:hover {
+  transform: translate(2px, -2px);
+}
+
+/* =================================
+   EDITORIAL PROJECT CAPTIONS
+================================= */
+
+.archive-caption {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 5px 15px;
+  color: var(--burgundy);
+  padding: 12px 0;
+  font-size: .75rem;
+  line-height: 1.6;
+}
+
+.archive-caption a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  color: var(--burgundy);
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+
+.archive-caption a:hover {
+  color: var(--cherry, #A51F40);
+}
+
+/* =================================
+   SOPHIE-O ORIGINAL BRAND COMPOSITION
+================================= */
+
+.archive-studio-art {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+  isolation: isolate;
+  min-height: 360px;
+  padding: clamp(35px, 6vw, 80px) 20px;
+  text-align: center;
+  overflow-wrap: anywhere;
+}
+
+/* Oversized signature star */
+
+.archive-studio-graphic {
+  position: absolute;
+  width: min(70%, 500px);
+  aspect-ratio: 1;
+  color: var(--playful-pink, #F4A8C5);
+  opacity: .16;
+  z-index: -1;
+  pointer-events: none;
+}
+
+.archive-studio-graphic svg.brand-icon {
+  display: block;
+  width: 100%;
+  height: 100%;
+  max-width: none;
+  max-height: none;
+}
+
+/* Original logo on a cream panel */
+
+.archive-studio-logo {
+  background: var(--cream);
+  width: min(75%, 280px);
+  padding: clamp(12px, 2vw, 24px);
+  transform: rotate(-4deg);
+  margin-bottom: 35px;
+}
+
+.archive-studio-logo img {
+  width: 100%;
+  height: auto;
+}
+
+/* Expressive typography */
+
+.creative-work .archive-studio-slogan {
+  font-family: var(--serif);
+  font-size: clamp(3rem, 9vw, 9rem);
+  line-height: .9;
+  color: var(--cream);
+  font-weight: 500;
+  letter-spacing: -.055em;
+}
+
+.archive-studio-slogan em {
+  color: var(--pink);
+}
+
+.archive-studio-label {
+  color: var(--cream);
+  font-size: .6875rem;
+  letter-spacing: 2px;
+  line-height: 1.6;
+  margin-top: 30px;
+}
+
+/* =================================
+   PORTFOLIO CLOSING CALL TO ACTION
+================================= */
+
+.archive-end {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 30px;
+  padding-top: 35px;
+  border-top: 1px solid var(--line);
+  margin-top: clamp(45px, 7vw, 100px);
+}
+
+.archive-end-copy {
+  min-width: 0;
+}
+
+.archive-end-copy .micro {
+  display: block;
+  margin-bottom: 20px;
+}
+
+.archive-end-copy h3 {
+  font-size: clamp(2.75rem, 6vw, 5.5rem);
+  letter-spacing: -.04em;
+  line-height: 1;
+  color: var(--burgundy);
+  margin-bottom: 20px;
+  overflow-wrap: anywhere;
+}
+
+.archive-end-copy h3 em {
+  color: var(--cherry, #A51F40);
+}
+
+.archive-end-copy p {
+  font-size: 1rem;
+  line-height: 1.7;
+}
+
+.archive-contact-link {
+  display: inline-flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  min-height: 48px;
+  max-width: 100%;
+  background: var(--cherry, #A51F40);
+  color: var(--cream);
+  border: 1px solid transparent;
+  padding: 16px 24px;
+  text-decoration: none;
+  font-size: .875rem;
+  line-height: 1.5;
+  transition: background .2s ease;
+}
+
+.archive-contact-link:hover {
+  background: var(--burgundy);
+}
+
+/* =================================
+   ACCESSIBLE KEYBOARD FOCUS
+================================= */
+
+.creative-work .archive-card a:focus-visible {
+  outline: 3px solid var(--project-ink);
+  outline-offset: 5px;
+  box-shadow: none;
+}
+
+.creative-work .archive-contact-link:focus-visible {
+  outline: 3px solid var(--charcoal);
+  outline-offset: 4px;
+  box-shadow: 0 0 0 3px var(--cream);
+}
+
+/* =================================
+   TABLET RESPONSIVE LAYOUT
+================================= */
+
+@media (max-width: 900px) {
+
+  .creative-work .archive-grid {
+    column-gap: 20px;
+    row-gap: 40px;
+  }
+
+  .creative-work .archive-cats {
+    margin-top: 35px;
+  }
+
+  .archive-card {
+    padding: 25px;
+  }
+
+  .creative-work .archive-project
+  .portfolio-details {
+    gap: 12px;
+  }
+
+  .creative-work .archive-project h3 {
+    font-size: clamp(2rem, 4vw, 3rem);
+  }
+
+  .creative-work .archive-featured h3 {
+    font-size: clamp(2.5rem, 6vw, 4rem);
+  }
+
+  .creative-work .archive-project
+  .portfolio-arrow svg {
+    width: 22px;
+    height: 22px;
+    max-width: 22px;
+    max-height: 22px;
+  }
+
+}
+
+/* =================================
+   MOBILE PORTFOLIO
+================================= */
+
+@media (max-width: 700px) {
+
+  .creative-work .archive-grid {
+    grid-template-columns: minmax(0, 1fr);
+    max-width: 550px;
+    gap: 35px;
+  }
+
+  .creative-work .archive-project,
+  .creative-work .archive-featured,
+  .creative-work .archive-cats {
+    grid-column: auto;
+    margin-top: 0;
+  }
+
+  .creative-work .archive-intro {
+    display: block;
+    margin-bottom: 35px;
+  }
+
+  .archive-introduction {
+    margin-top: 20px;
+  }
+
+  .archive-heading h2 {
+    font-size: clamp(3.5rem, 12vw, 5.5rem);
+  }
+
+  .archive-card {
+    padding: 22px;
+  }
+
+  .archive-number {
+    font-size: 3.5rem;
+  }
+
+  .archive-category {
+    font-size: .6875rem;
+    letter-spacing: .7px;
+  }
+
+  .creative-work .archive-project
+  .portfolio-image {
+    aspect-ratio: 4 / 3;
+    padding: 10px 0 20px;
+  }
+
+  .creative-work .archive-project
+  .portfolio-details {
+    padding-top: 20px;
+  }
+
+  .creative-work .archive-project h3 {
+    font-size: clamp(2rem, 8vw, 3rem);
+  }
+
+  .creative-work .archive-project
+  .archive-description {
+    font-size: .9375rem;
+    line-height: 1.75;
+  }
+
+  .archive-tags {
+    gap: 6px;
+    margin-top: 15px;
+  }
+
+  .archive-tags li {
+    font-size: .75rem;
+    padding: 4px 9px;
+  }
+
+  .archive-studio-art {
+    min-height: 280px;
+    padding: 35px 5px;
+  }
+
+  .archive-studio-logo {
+    margin-bottom: 25px;
+  }
+
+  .creative-work .archive-studio-slogan {
+    font-size: clamp(3rem, 11vw, 5rem);
+  }
+
+  .archive-studio-label {
+    letter-spacing: 1px;
+    font-size: .625rem;
+    margin-top: 20px;
+  }
+
+  .archive-end {
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 20px;
+  }
+
+  .archive-contact-link {
+    width: 100%;
+  }
+
+}
+
+/* =================================
+   SMALL SCREENS AND ZOOM REFLOW
+================================= */
+
+@media (max-width: 420px) {
+
+  .archive-card {
+    padding: 18px;
+  }
+
+  .archive-top {
+    gap: 10px;
+  }
+
+  .creative-work .archive-project
+  .portfolio-details {
+    flex-wrap: wrap;
+  }
+
+  .archive-project-info {
+    flex: 1 1 100%;
+  }
+
+  .creative-work .archive-project
+  .portfolio-arrow {
+    width: 44px;
+    min-height: 44px;
+  }
+
+  .archive-caption {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+}
+
+/* =================================
+   REDUCED MOTION
+================================= */
+
+@media (prefers-reduced-motion: reduce) {
+
+  .creative-work *,
+  .creative-work *::before,
+  .creative-work *::after {
+    animation: none !important;
+    transition: none !important;
+  }
+
+  .creative-work a.portfolio-image:hover img,
+  .creative-work a.portfolio-image:focus-visible img,
+  .creative-work .portfolio-arrow:hover {
+    transform: none;
+  }
+
+}
+
+/* =================================
+   HIGH CONTRAST MODE
+================================= */
+
+@media (prefers-contrast: more) {
+
+  .archive-card {
+    border: 2px solid var(--project-ink);
+  }
+
+  .archive-top,
+  .creative-work .archive-project
+  .portfolio-details {
+    border-color: var(--project-ink);
+  }
+
+}
+
+@media (forced-colors: active) {
+
+  .archive-card {
+    border: 1px solid CanvasText;
+  }
+
+  .archive-tags li,
+  .archive-contact-link,
+  .creative-work .portfolio-arrow {
+    border: 1px solid ButtonText;
+  }
+
+  .creative-work a:focus-visible {
+    outline: 3px solid Highlight !important;
+    box-shadow: none !important;
+  }
+
+  .archive-studio-graphic {
+    display: none;
+  }
+
+}
+
+/* =================================
+   END OF CREATIVE ARCHIVE
+================================= */
