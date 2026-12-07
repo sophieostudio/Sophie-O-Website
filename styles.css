@@ -472,3 +472,15 @@
   color: var(--burgundy);
   font-style: italic;
 }
+/* PREVENT EMOJI-STYLE SYMBOLS */
+
+.seal,
+.seal span,
+.seal svg text,
+.ticker,
+.ticker-group span,
+.portfolio-arrow,
+.round-link span,
+.footer-top span:last-child {
+  font-variant-emoji: text;
+}
