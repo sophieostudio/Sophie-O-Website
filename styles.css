@@ -484,3 +484,70 @@
 .footer-top span:last-child {
   font-variant-emoji: text;
 }
+/* CUSTOM SOPHIE-O BRAND SYMBOLS */
+
+.brand-star {
+  display: inline-block;
+  width: 1em;
+  height: 1em;
+  background-color: currentColor;
+  vertical-align: -0.1em;
+
+  -webkit-mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M12 1v22M1 12h22M4.2 4.2l15.6 15.6M4.2 19.8L19.8 4.2' stroke='black' stroke-width='2.5' stroke-linecap='round'/%3E%3C/svg%3E") center / contain no-repeat;
+
+  mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M12 1v22M1 12h22M4.2 4.2l15.6 15.6M4.2 19.8L19.8 4.2' stroke='black' stroke-width='2.5' stroke-linecap='round'/%3E%3C/svg%3E") center / contain no-repeat;
+}
+/* =================================
+   SOPHIE-O — CROSS-DEVICE SYMBOL FIX
+================================= */
+
+body {
+  font-variant-emoji: text;
+}
+
+/* ROTATING SEAL */
+
+.seal svg text {
+  font-variant-emoji: text;
+}
+
+.seal > span {
+  font-size: 0;
+}
+
+.seal > span::before {
+  content: "";
+  display: block;
+  width: 48px;
+  height: 48px;
+  background: var(--burgundy);
+
+  -webkit-mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M12 1v22M1 12h22M4.2 4.2l15.6 15.6M4.2 19.8L19.8 4.2' stroke='black' stroke-width='2.5' stroke-linecap='round'/%3E%3C/svg%3E") center / contain no-repeat;
+
+  mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M12 1v22M1 12h22M4.2 4.2l15.6 15.6M4.2 19.8L19.8 4.2' stroke='black' stroke-width='2.5' stroke-linecap='round'/%3E%3C/svg%3E") center / contain no-repeat;
+}
+
+/* FOOTER STAR */
+
+.footer-top > span:last-child {
+  font-size: 0;
+}
+
+.footer-top > span:last-child::before {
+  content: "";
+  display: block;
+  width: 28px;
+  height: 28px;
+  background: var(--pink);
+
+  -webkit-mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M12 1v22M1 12h22M4.2 4.2l15.6 15.6M4.2 19.8L19.8 4.2' stroke='black' stroke-width='2.5' stroke-linecap='round'/%3E%3C/svg%3E") center / contain no-repeat;
+
+  mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M12 1v22M1 12h22M4.2 4.2l15.6 15.6M4.2 19.8L19.8 4.2' stroke='black' stroke-width='2.5' stroke-linecap='round'/%3E%3C/svg%3E") center / contain no-repeat;
+}
+
+@media (max-width: 700px) {
+  .seal > span::before {
+    width: 30px;
+    height: 30px;
+  }
+}
