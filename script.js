@@ -6,6 +6,7 @@
 
 const ticker = document.querySelector('.ticker');
 const toggle = document.querySelector('#motion-toggle');
+
 const reduced = window.matchMedia(
   '(prefers-reduced-motion: reduce)'
 );
@@ -26,11 +27,13 @@ if (ticker && toggle && !reduced.matches) {
       paused ? 'Play moving banner' : 'Pause moving banner'
     );
 
-    const seal = document.querySelector('.seal svg');
+    const seal = document.querySelector('.seal > svg');
 
     if (seal) {
+
       seal.style.animationPlayState =
         paused ? 'paused' : 'running';
+
     }
 
   });
@@ -46,23 +49,32 @@ const form = document.querySelector('#inquiry');
 if (form) {
 
   const status = document.querySelector('#form-status');
+
   const submitButton = form.querySelector(
     'button[type="submit"]'
   );
 
-  const originalButtonText = submitButton.textContent.trim();
+  // Preserve the original button and custom SVG arrow.
+
+  const originalButtonHTML = submitButton.innerHTML;
 
   form.addEventListener('submit', async (event) => {
 
     event.preventDefault();
 
+    // Prevent duplicate submissions.
+
     if (submitButton.disabled) return;
 
     submitButton.disabled = true;
-    submitButton.textContent = 'Sending your inquiry...';
+
+    submitButton.textContent =
+      'Sending your inquiry...';
 
     status.className = 'form-sending';
-    status.textContent = 'Sending your project details.';
+
+    status.textContent =
+      'Sending your project details.';
 
     const data = new FormData(form);
 
@@ -80,6 +92,8 @@ if (form) {
 
       });
 
+      /* SUCCESSFUL SUBMISSION */
+
       if (response.ok) {
 
         status.className = 'form-success';
@@ -90,6 +104,8 @@ if (form) {
         form.reset();
 
       } else {
+
+        /* SUBMISSION ERROR */
 
         status.className = 'form-error';
 
@@ -109,6 +125,8 @@ if (form) {
 
     } catch (error) {
 
+      /* CONNECTION ERROR */
+
       status.className = 'form-error';
 
       status.textContent =
@@ -116,9 +134,11 @@ if (form) {
 
     } finally {
 
+      /* RESTORE ORIGINAL BUTTON */
+
       submitButton.disabled = false;
 
-      submitButton.textContent = originalButtonText;
+      submitButton.innerHTML = originalButtonHTML;
 
     }
 

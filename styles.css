@@ -551,3 +551,138 @@ body {
     height: 30px;
   }
 }
+/* =================================
+   SOPHIE-O CUSTOM VECTOR ICONS
+================================= */
+
+.brand-icon {
+  display: inline-block;
+  width: 1em;
+  height: 1em;
+  flex-shrink: 0;
+  vertical-align: -0.1em;
+  color: inherit;
+  overflow: visible;
+  pointer-events: none;
+}
+
+/* NAVIGATION AND TEXT LINKS */
+
+.nav-cta .brand-icon,
+.about-link .brand-icon,
+.service-copy .brand-icon,
+.footer-social .brand-icon,
+.footer-bottom .brand-icon {
+  width: 0.85em;
+  height: 0.85em;
+  margin-left: 4px;
+}
+
+/* HERO BUTTON ARROW */
+
+.round-link span .brand-icon {
+  width: 26px;
+  height: 26px;
+}
+
+/* ROTATING BRAND SEAL */
+
+.seal > .seal-center {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--burgundy);
+}
+
+.seal > svg {
+  width: 100%;
+  height: 100%;
+}
+
+.seal > .seal-center > .seal-star {
+  position: static;
+  width: 42px;
+  height: 42px;
+  animation: none !important;
+  transform: none;
+}
+
+/* REMOVE PREVIOUS GENERATED STARS */
+
+.seal > .seal-center::before,
+.footer-top > .footer-star::before {
+  content: none;
+  display: none;
+}
+
+/* MOVING TYPOGRAPHY BANNER */
+
+.ticker-group > span {
+  display: flex;
+  align-items: center;
+  flex-shrink: 0;
+  white-space: nowrap;
+  gap: 16px;
+  padding-right: 16px;
+}
+
+.ticker-group .brand-icon {
+  width: 12px;
+  height: 12px;
+  color: var(--cream);
+}
+
+/* PORTFOLIO ARROWS */
+
+.portfolio-arrow .brand-icon {
+  width: 22px;
+  height: 22px;
+}
+
+/* PROJECT INQUIRY BUTTON */
+
+.hero-button .brand-icon {
+  width: 14px;
+  height: 14px;
+  margin-left: 6px;
+}
+
+/* FOOTER STAR */
+
+.footer-top > .footer-star {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.footer-star .brand-icon {
+  width: 30px;
+  height: 30px;
+  color: var(--pink);
+}
+
+/* MOBILE ICON SIZING */
+
+@media (max-width: 700px) {
+
+  .seal > .seal-center > .seal-star {
+    width: 28px;
+    height: 28px;
+  }
+
+  .round-link span .brand-icon {
+    width: 20px;
+    height: 20px;
+  }
+
+  .portfolio-arrow .brand-icon {
+    width: 18px;
+    height: 18px;
+  }
+
+  .footer-star .brand-icon {
+    width: 24px;
+    height: 24px;
+  }
+
+}
