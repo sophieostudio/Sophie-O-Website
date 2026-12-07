@@ -1,0 +1,34 @@
+/* Sophie-O: editorial case studies. Loaded after styles.css. */
+.cs-main{max-width:1440px;margin:auto;padding:10px var(--gutter) 70px}
+.cs-hero .edition{margin-bottom:clamp(30px,5vw,65px)}
+.cs-hero .edition a,.cs-next .edition a{text-decoration:none}
+.cs-title{display:flex;align-items:center;justify-content:space-between;gap:20px}
+.cs-title h1{font-size:clamp(58px,10vw,140px);letter-spacing:-.06em;line-height:.88;min-width:0;overflow-wrap:break-word}
+.cs-title h1 em{display:inline-block;margin-left:clamp(0px,5vw,65px)}
+.cs-mark{font-size:clamp(45px,9vw,125px);color:var(--burgundy);line-height:1}
+.cs-intro{display:flex;justify-content:space-between;align-items:end;flex-wrap:wrap;gap:20px;margin:35px 0 45px}
+.cs-intro p{font-size:clamp(16px,2vw,23px);max-width:550px}
+.cs-link{color:var(--burgundy);text-decoration:none;border-bottom:1px solid currentColor;padding-bottom:4px}
+.cs-preview{max-width:900px;margin:0 auto 70px}
+.cs-frame{background:var(--project-bg);padding:clamp(15px,4vw,48px)}
+.cs-frame img{width:100%;height:auto;box-shadow:0 12px 30px #302f341c}
+.cs-preview figcaption{display:flex;justify-content:space-between;gap:12px;padding-top:12px;color:var(--burgundy);font-size:11px;letter-spacing:1px;text-transform:uppercase}
+.cs-story{display:grid;grid-template-columns:minmax(130px,.7fr) minmax(0,2fr);gap:35px;border-top:1px solid var(--line);padding:45px 0 65px}
+.cs-story h2,.cs-decisions h2{font-size:clamp(42px,6vw,82px);margin-bottom:25px}
+.cs-story p{font-size:17px;max-width:720px;line-height:1.8}
+.cs-meta{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px;margin-top:35px;padding-top:20px;border-top:1px solid var(--line)}
+.cs-meta dt{font-size:11px;text-transform:uppercase;letter-spacing:1px;color:var(--burgundy)}
+.cs-meta dd{margin:5px 0 0;font-size:14px}
+.cs-decisions{background:var(--project-bg);padding:clamp(22px,4vw,55px);margin-bottom:65px;color:var(--project-ink)}
+.cs-decisions h2,.cs-decisions h3,.cs-decisions .micro,.cs-decisions .edition{color:var(--project-ink)}
+.cs-decisions-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:25px;margin-top:35px}
+.cs-decisions-grid article{border-top:1px solid currentColor;padding-top:18px}
+.cs-decisions-grid h3{font-size:clamp(26px,3vw,37px);margin:15px 0;line-height:1.05}
+.cs-decisions-grid p{font-size:14px;line-height:1.7}
+.cs-palette{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin:30px 0 10px;max-width:660px}
+.cs-swatch{aspect-ratio:1.25;border:1px solid var(--line)}
+.cs-palette span,.cs-story .cs-caption{font-size:11px;color:var(--burgundy);display:block;margin-top:6px}
+.cs-next{background:var(--pink);padding:clamp(22px,4vw,50px)}
+.cs-next-link{display:flex;justify-content:space-between;align-items:center;gap:20px;font-family:var(--serif);font-size:clamp(36px,7vw,90px);line-height:1;color:var(--burgundy);text-decoration:none}
+.cs-next-link:hover{text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:6px}
+@media(max-width:750px){.cs-main{padding-bottom:35px}.cs-title h1{font-size:clamp(48px,11vw,80px)}.cs-mark{display:none}.cs-title h1 em{margin-left:0}.cs-story{grid-template-columns:1fr;gap:15px;padding:30px 0 40px}.cs-preview{margin-bottom:40px}.cs-decisions-grid{grid-template-columns:1fr}.cs-decisions{margin-bottom:40px}.cs-palette{grid-template-columns:repeat(2,minmax(0,1fr))}.cs-meta{grid-template-columns:1fr 1fr}.cs-story p{font-size:15px}.cs-preview figcaption{font-size:10px}.cs-intro{margin:25px 0}.cs-next .edition{margin-bottom:25px}}
