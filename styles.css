@@ -5257,3 +5257,78 @@ body.motion-paused .creative-hero .seal > svg {
 .project-links .live-project-link {
   margin-top: 0;
 }
+/* =================================
+   CASE STUDY / LIVE WEBSITE BUTTONS
+================================= */
+
+.case-project-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 15px;
+  margin-top: 25px;
+  margin-bottom: 25px;
+}
+
+.case-live-link {
+  display: inline-flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 25px;
+  min-height: 48px;
+  max-width: 100%;
+  padding: 15px 25px;
+  background: var(--burgundy);
+  color: var(--cream);
+  border: 1px solid var(--burgundy);
+  font-size: .875rem;
+  font-weight: 500;
+  line-height: 1.5;
+  text-decoration: none;
+  transition: background .25s ease,
+              color .25s ease;
+}
+
+.case-live-link span {
+  font-size: 1.25rem;
+}
+
+.case-live-link:hover {
+  background: var(--cherry, #A51F40);
+  border-color: var(--cherry, #A51F40);
+  color: var(--cream);
+}
+
+.case-live-link:focus-visible {
+  outline: 3px solid var(--charcoal);
+  outline-offset: 4px;
+  box-shadow: 0 0 0 3px var(--cream);
+}
+
+@media (max-width: 600px) {
+
+  .case-live-link {
+    width: 100%;
+  }
+
+}
+
+@media (prefers-reduced-motion: reduce) {
+
+  .case-live-link {
+    transition: none;
+  }
+
+}
+
+@media (forced-colors: active) {
+
+  .case-live-link {
+    border: 2px solid ButtonText;
+  }
+
+  .case-live-link:focus-visible {
+    outline: 3px solid Highlight;
+    box-shadow: none;
+  }
+
+}
