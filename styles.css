@@ -5332,3 +5332,30 @@ body.motion-paused .creative-hero .seal > svg {
   }
 
 }
+/* =================================
+   CONSISTENT PORTFOLIO LINK ARROWS
+================================= */
+
+.live-project-link svg.project-link-arrow,
+.case-live-link svg.project-link-arrow {
+  display: inline-block;
+  width: 16px;
+  height: 16px;
+  min-width: 16px;
+  max-width: 16px;
+  max-height: 16px;
+  flex: 0 0 16px;
+  color: inherit;
+  fill: none;
+  vertical-align: middle;
+  pointer-events: none;
+}
+
+.case-live-link svg.project-link-arrow {
+  width: 20px;
+  height: 20px;
+  min-width: 20px;
+  max-width: 20px;
+  max-height: 20px;
+  flex: 0 0 20px;
+}
