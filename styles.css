@@ -4554,32 +4554,48 @@ body.motion-paused .creative-hero .seal > svg {
   margin-top: 70px;
 }
 
+
 /* =================================
    INDIVIDUAL PROJECT COLOR PALETTES
+   SOPHIE-O SIGNATURE BRAND COLORS
 ================================= */
 
+/* 01 / More to Missoula */
+
 .archive-missoula {
-  --project-bg: #D6DFDA;
-  --project-ink: #364C40;
-  --project-line: rgba(54, 76, 64, .4);
-}
-
-.archive-wedding {
-  --project-bg: #E4E7EB;
-  --project-ink: #574652;
-  --project-line: rgba(87, 70, 82, .4);
-}
-
-.archive-cats {
   --project-bg: #EBD2DA;
   --project-ink: #755260;
   --project-line: rgba(117, 82, 96, .4);
 }
 
+/* 02 / Sophie & Draven */
+
+.archive-wedding {
+  --project-bg: #755260;
+  --project-ink: #FAF7F4;
+  --project-line: rgba(250, 247, 244, .5);
+}
+
+/* 03 / My Favorite Cats */
+
+.archive-cats {
+  --project-bg: #F4A8C5;
+  --project-ink: #821631;
+  --project-line: rgba(130, 22, 49, .4);
+}
+
+/* 04 / Sophie-O Design Studio */
+
 .archive-studio {
   --project-bg: #A51F40;
   --project-ink: #FAF7F4;
   --project-line: rgba(250, 247, 244, .5);
+}
+
+/* Keep project image backgrounds consistent */
+
+.creative-work .archive-project .portfolio-image {
+  background: transparent;
 }
 
 /* =================================
