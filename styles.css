@@ -670,21 +670,20 @@ svg.brand-icon {
 }
 
 .missoula-preview {
-  background: #EADDE2;
-}
-
-.wedding-preview {
-  background: #D6DFDA;
-}
-
-.cats-preview {
-  background: #E3E6DC;
-}
-
-.studio-preview {
   background: var(--pink);
 }
 
+.wedding-preview {
+  background: var(--burgundy);
+}
+
+.cats-preview {
+  background: var(--playful-pink);
+}
+
+.studio-preview {
+  background: var(--cherry);
+}
 .studio-art {
   flex-direction: column;
   gap: 10px;
@@ -5208,3 +5207,53 @@ body.motion-paused .creative-hero .seal > svg {
 /* =================================
    END OF CREATIVE ARCHIVE
 ================================= */
+/* =================================
+   PORTFOLIO LIVE WEBSITE LINKS
+================================= */
+
+.creative-work .live-project-link {
+  display: inline-flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 10px;
+  min-height: 44px;
+  max-width: 100%;
+  margin-top: 15px;
+  color: var(--project-ink);
+  font-size: .9375rem;
+  font-weight: 600;
+  line-height: 1.5;
+  text-decoration: underline;
+  text-underline-offset: 5px;
+  overflow-wrap: anywhere;
+}
+
+.creative-work .live-project-link span {
+  font-size: 1.15rem;
+}
+
+.creative-work .live-project-link:hover {
+  text-decoration-thickness: 2px;
+}
+
+.creative-work .live-project-link:focus-visible {
+  outline: 3px solid var(--project-ink);
+  outline-offset: 4px;
+}
+
+@media (forced-colors: active) {
+  .creative-work .live-project-link {
+    color: LinkText;
+  }
+}
+.project-links {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px 25px;
+  margin-top: 15px;
+}
+
+.project-links .live-project-link {
+  margin-top: 0;
+}
